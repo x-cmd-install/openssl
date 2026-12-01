@@ -14,14 +14,14 @@ x install openssl
 
 ## Code insight
 
-Total: **1,041,557** lines of code across **2854** files in the top 5 languages.
+Total: **1,041,637** lines of code across **2855** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 679,804 | 109,540 | 102,996 | 1703 |
-| Perl | 241,089 | 27,718 | 32,162 | 355 |
-| CHeader | 57,704 | 22,846 | 8,980 | 493 |
-| Autoconf | 35,897 | 5,063 | 8,950 | 261 |
+| C | 679,851 | 109,549 | 103,003 | 1703 |
+| Perl | 241,092 | 27,718 | 32,162 | 355 |
+| CHeader | 57,704 | 22,872 | 8,980 | 493 |
+| Autoconf | 35,927 | 5,064 | 8,954 | 262 |
 | Bitbake | 10,001 | 822 | 533 | 42 |
 
 ## OpenSSF Scorecard
@@ -42,37 +42,37 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `openssl-4.1.0` (2026-10-23)
-- **Last commit**: 2026-11-26
+- **Latest**: `openssl-3.5.10` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 31,581 · **Forks**: 11,659 · **Open issues**: 12,008 · **Contributors**: 1,288
+- **Stars**: 31,594 · **Forks**: 11,663 · **Open issues**: 12,013 · **Contributors**: 1,289
 
 ## Totals (cumulative)
 
-- **Releases**: 323 · **Merged PRs**: 153 · **Open PRs**: 725 · **Closed issues**: 11009 · **Open issues**: 999 · **Commits**: 41833
+- **Releases**: 326 · **Merged PRs**: 153 · **Open PRs**: 737 · **Closed issues**: 11074 · **Open issues**: 939 · **Commits**: 41842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 264 | 43 | 116 | 121 |
-| last60d | 2026-10-01 | 2 | 3 | 366 | 78 | 165 | 294 |
-| 90d | 2026-09-01 | 8 | 5 | 433 | 126 | 198 | 535 |
-| last180d | 2026-06-03 | 18 | 5 | 545 | 284 | 311 | 1380 |
-| 360d | 2025-12-05 | 31 | 8 | 646 | 600 | 442 | 2686 |
-| last720d | 2024-12-10 | 54 | 15 | 692 | 1283 | 613 | 5731 |
+| 30d | 2026-11-01 | 3 | 1 | 274 | 46 | 118 | 129 |
+| last60d | 2026-10-02 | 5 | 3 | 377 | 80 | 166 | 303 |
+| 90d | 2026-09-02 | 11 | 5 | 445 | 130 | 196 | 544 |
+| last180d | 2026-06-04 | 21 | 5 | 555 | 285 | 310 | 1389 |
+| 360d | 2025-12-06 | 34 | 8 | 658 | 615 | 433 | 2695 |
+| last720d | 2024-12-11 | 57 | 15 | 704 | 1297 | 604 | 5732 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [openssl-4.1.0.tar.gz](https://github.com/openssl/openssl/releases/download/openssl-4.1.0/openssl-4.1.0.tar.gz) | 53.2 MiB | `native/unknown` |
-| [openssl-4.1.0.tar.gz.asc](https://github.com/openssl/openssl/releases/download/openssl-4.1.0/openssl-4.1.0.tar.gz.asc) | 931 B | `other` |
-| [openssl-4.1.0.tar.gz.sha1](https://github.com/openssl/openssl/releases/download/openssl-4.1.0/openssl-4.1.0.tar.gz.sha1) | 63 B | `other` |
-| [openssl-4.1.0.tar.gz.sha256](https://github.com/openssl/openssl/releases/download/openssl-4.1.0/openssl-4.1.0.tar.gz.sha256) | 87 B | `other` |
+| [openssl-4.1.1.tar.gz](https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz) | 53.3 MiB | `native/unknown` |
+| [openssl-4.1.1.tar.gz.asc](https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.asc) | 931 B | `other` |
+| [openssl-4.1.1.tar.gz.sha1](https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.sha1) | 63 B | `other` |
+| [openssl-4.1.1.tar.gz.sha256](https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.sha256) | 87 B | `other` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for openssl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:46:12Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:55:45Z._
