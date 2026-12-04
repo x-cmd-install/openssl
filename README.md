@@ -14,13 +14,13 @@ x install openssl
 
 ## Code insight
 
-Total: **1,042,257** lines of code across **2857** files in the top 5 languages.
+Total: **1,042,389** lines of code across **2857** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 680,455 | 109,649 | 103,085 | 1704 |
+| C | 680,585 | 109,635 | 103,104 | 1704 |
 | Perl | 241,092 | 27,718 | 32,162 | 355 |
-| CHeader | 57,713 | 22,898 | 8,986 | 494 |
+| CHeader | 57,715 | 22,912 | 8,988 | 494 |
 | Autoconf | 35,934 | 5,064 | 8,954 | 262 |
 | Bitbake | 10,001 | 822 | 533 | 42 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `openssl-3.5.10` (2026-12-01)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 31,606 · **Forks**: 11,670 · **Open issues**: 12,017 · **Contributors**: 1,291
+- **Stars**: 31,618 · **Forks**: 11,677 · **Open issues**: 12,022 · **Contributors**: 1,291
 
 ## Totals (cumulative)
 
-- **Releases**: 326 · **Merged PRs**: 153 · **Open PRs**: 754 · **Closed issues**: 11099 · **Open issues**: 918 · **Commits**: 41854
+- **Releases**: 326 · **Merged PRs**: 153 · **Open PRs**: 769 · **Closed issues**: 11102 · **Open issues**: 920 · **Commits**: 41859
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 3 | 1 | 291 | 44 | 116 | 140 |
-| last60d | 2026-10-03 | 5 | 3 | 394 | 84 | 167 | 314 |
-| 90d | 2026-09-03 | 11 | 5 | 460 | 134 | 195 | 556 |
-| last180d | 2026-06-05 | 21 | 5 | 571 | 290 | 310 | 1401 |
-| 360d | 2025-12-07 | 34 | 8 | 675 | 618 | 434 | 2707 |
-| last720d | 2024-12-12 | 57 | 14 | 721 | 1317 | 584 | 5739 |
+| 30d | 2026-11-04 | 3 | 1 | 295 | 40 | 113 | 145 |
+| last60d | 2026-10-05 | 5 | 3 | 406 | 83 | 168 | 319 |
+| 90d | 2026-09-05 | 11 | 5 | 470 | 132 | 197 | 561 |
+| last180d | 2026-06-07 | 21 | 5 | 585 | 291 | 313 | 1406 |
+| 360d | 2025-12-09 | 34 | 8 | 688 | 616 | 436 | 2712 |
+| last720d | 2024-12-14 | 57 | 14 | 736 | 1318 | 587 | 5735 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for openssl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:21:47Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:39:13Z._
