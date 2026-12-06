@@ -48,22 +48,22 @@ x install openssl
 
 ## 流行度
 
-- **Star**: 31,632 · **Fork**: 11,678 · **开放 issue**: 12,031 · **贡献者**: 1,288
+- **Star**: 31,645 · **Fork**: 11,682 · **开放 issue**: 12,036 · **贡献者**: 1,288
 
 ## 累计统计
 
-- **发布数**: 326 · **已合并 PR**: 153 · **开放 PR**: 777 · **已关闭 issue**: 11106 · **开放 issue**: 925 · **提交数**: 41874
+- **发布数**: 326 · **已合并 PR**: 153 · **开放 PR**: 785 · **已关闭 issue**: 11106 · **开放 issue**: 930 · **提交数**: 41874
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 1 | 301 | 39 | 118 | 159 |
-| last60d | 2026-10-06 | 5 | 3 | 411 | 83 | 175 | 333 |
-| 90d | 2026-09-06 | 11 | 5 | 474 | 132 | 202 | 575 |
-| last180d | 2026-06-08 | 21 | 5 | 592 | 293 | 319 | 1419 |
-| 360d | 2025-12-10 | 34 | 8 | 696 | 619 | 441 | 2725 |
-| last720d | 2024-12-15 | 57 | 14 | 744 | 1319 | 592 | 5750 |
+| 30d | 2026-11-06 | 3 | 1 | 305 | 39 | 121 | 109 |
+| last60d | 2026-10-07 | 5 | 3 | 416 | 82 | 177 | 313 |
+| 90d | 2026-09-07 | 11 | 5 | 476 | 130 | 206 | 492 |
+| last180d | 2026-06-09 | 21 | 5 | 598 | 292 | 324 | 1374 |
+| 360d | 2025-12-11 | 34 | 8 | 704 | 619 | 446 | 2663 |
+| last720d | 2024-12-16 | 57 | 14 | 752 | 1317 | 597 | 5750 |
 
 ## Release 资产
 
@@ -74,25 +74,6 @@ x install openssl
 | [openssl-4.1.1.tar.gz.sha1](https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.sha1) | 63 B | `other` |
 | [openssl-4.1.1.tar.gz.sha256](https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.sha256) | 87 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/openssl) 上共有 **971** 个发行版报告此项目。**42** 个 ✅ 已是最新上游版本，**610** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.5.9` | 🪦 legacy |
-| Debian 14 | `3.5.9` | 🪦 legacy |
-| Debian 13 | `3.5.9` | 🪦 legacy |
-| Ubuntu 26.04 LTS | `3.5.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.0.13` | ⚠️ outdated |
-| Arch | `4.1.1` | ✅ latest |
-| Homebrew | `3.5.10` | 🪦 legacy |
-| Fedora rawhide | `4.0.3` | ⚠️ outdated |
-| Nix unstable | `3.5.9` | 🪦 legacy |
-| Void | `3.5.10` | ⚠️ outdated |
-| Alpine edge | `3.5.10` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.5.3` | ⚠️ outdated |
-
 ## 改进这些数据
 
 openssl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `openssl` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -102,4 +83,4 @@ openssl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:50:57Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T07:53:04Z._
