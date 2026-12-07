@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 55863916,
       "digest": "sha256:cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62",
-      "download_count": 53964,
+      "download_count": 67510,
       "created_at": "2026-12-01T14:10:49Z",
       "updated_at": "2026-12-01T14:10:53Z",
       "browser_download_url": "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 931,
       "digest": "sha256:683ccde1858806d99f45d12bc1adf29515808e70c669fc8dc24b0609a0e33f4f",
-      "download_count": 1858,
+      "download_count": 2192,
       "created_at": "2026-12-01T14:10:49Z",
       "updated_at": "2026-12-01T14:10:49Z",
       "browser_download_url": "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 63,
       "digest": "sha256:24b3280bb5a6c1da9134af235224f379be0926ac999d2a49b9a192ca02714aca",
-      "download_count": 148,
+      "download_count": 160,
       "created_at": "2026-12-01T14:10:49Z",
       "updated_at": "2026-12-01T14:10:49Z",
       "browser_download_url": "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.sha1"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:e92299a525f1174ed54d7ad7045b133dbb0384149e05a8269945ecc9a0bf4579",
-      "download_count": 1070,
+      "download_count": 1294,
       "created_at": "2026-12-01T14:10:49Z",
       "updated_at": "2026-12-01T14:10:50Z",
       "browser_download_url": "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.sha256"
