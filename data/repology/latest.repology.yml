@@ -1,8 +1,37 @@
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 3.5.9
+  origversion: null
+  status: outdated
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 0.9.8zg
-  origversion: 0.9.8zg-1
+  version: 1.0.0b
+  origversion: 1.0.0b-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0c
+  origversion: 1.0.0c-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0f
+  origversion: 1.0.0f-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0h
+  origversion: 1.0.0h-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -15,22 +44,43 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.0o
-  origversion: 1.0.0o-1
+  version: 1.0.0k
+  origversion: 1.0.0k-2
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.0q
-  origversion: 1.0.0q-1
+  version: 1.0.0s
+  origversion: 1.0.0s-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.1k
-  origversion: 1.0.1k-1
+  version: 1.0.0t
+  origversion: 1.0.0t-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0t
+  origversion: 1.0.0t-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.1i
+  origversion: 1.0.1i-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.1l
+  origversion: 1.0.1l-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -43,43 +93,38 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.1t
-  origversion: 1.0.1t-1
+  version: 1.0.2i
+  origversion: 1.0.2i-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.2m
-  origversion: 1.0.2m-1
+  version: 1.0.2k
+  origversion: 1.0.2k-1
   status: legacy
   vulnerable: true
-- repo: slackware_current
-  subrepo: slackware
-  binname: openssl
-  visiblename: openssl
-  version: 3.5.10
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 3.5.9
-  origversion: null
-  status: outdated
-- repo: pclinuxos
+- repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 3.5.9
-  origversion: 3.5.9-1pclos2026
-  status: outdated
-  summary: Secure Sockets Layer communications libs & utils
-  categories:
-    - System/Libraries
+  version: 1.0.2l
+  origversion: 1.0.2l-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2n
+  origversion: 1.0.2n-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2p
+  origversion: 1.0.2p-1
+  status: legacy
+  vulnerable: true
 - repo: slackware64_current
   subrepo: slackware64
   binname: openssl
@@ -89,17 +134,6 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
-- repo: manjaro_testing
-  subrepo: core
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 4.1.1
-  origversion: 4.1.1-1
-  status: newest
-  summary: The Open Source toolkit for cryptography and Transport Layer Security
-  licenses:
-    - Apache-2.0
 - repo: slackware64_current
   subrepo: slackware64
   binname: openssl-solibs
@@ -141,9 +175,31 @@
     - openssl-libs
     - openssl
   visiblename: openssl
+  version: 3.5.10
+  origversion: 1:3.5.10-1.el9_9
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: almalinux_9
+  subrepo: BaseOS
+  srcname: openssl
+  binnames:
+    - openssl-debugsource
+    - openssl-debuginfo
+    - openssl-fips-provider
+    - openssl-perl
+    - openssl-devel
+    - openssl-libs
+    - openssl
+  visiblename: openssl
   version: 3.5.9
   origversion: 1:3.5.9-1.el9_9
-  status: outdated
+  status: legacy
   summary: Utilities from the general purpose cryptography library with TLS implementation
   maintainers:
     - packager@almalinux.org
@@ -1019,17 +1075,15 @@
     - fallback-mnt-aosc@repology
   categories:
     - libs
-- repo: aur
-  srcname: mingw-w64-openssl
-  binname: mingw-w64-openssl
-  visiblename: mingw-w64-openssl
+- repo: arch
+  subrepo: core
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
   version: 4.1.1
   origversion: 4.1.1-1
   status: newest
-  summary: The Open Source toolkit for cryptography and Transport Layer Security (mingw-w64)
-  maintainers:
-    - pingplug@aur
-    - martchus@aur
+  summary: The Open Source toolkit for cryptography and Transport Layer Security
   licenses:
     - Apache-2.0
 - repo: arch
@@ -1043,15 +1097,16 @@
   summary: The Open Source toolkit for cryptography and Transport Layer Security; Version 3.5 LTS
   licenses:
     - Apache-2.0
-- repo: arch
-  subrepo: core
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
+- repo: aur
+  srcname: android-x86-openssl
+  binname: android-x86-openssl
+  visiblename: android-x86-openssl
   version: 4.1.1
   origversion: 4.1.1-1
   status: newest
-  summary: The Open Source toolkit for cryptography and Transport Layer Security
+  summary: The Open Source toolkit for cryptography and Transport Layer Security (Android, x86)
+  maintainers:
+    - martchus@aur
   licenses:
     - Apache-2.0
 - repo: arch
@@ -1063,6 +1118,43 @@
   origversion: 1:4.1.1-1
   status: newest
   summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (32-bit)
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: openssl-git
+  binname: openssl-git
+  visiblename: openssl-git
+  version: 3.4.1.r1093.gba90c49125
+  origversion: 3.4.1.r1093.gba90c49125-1
+  status: rolling
+  summary: Toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: openssl-static
+  binname: openssl-static
+  visiblename: openssl-static
+  version: 4.1.1
+  origversion: 4.1.1-1
+  status: newest
+  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (with static libs)
+  maintainers:
+    - txtsd@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: mingw-w64-openssl
+  binname: mingw-w64-openssl
+  visiblename: mingw-w64-openssl
+  version: 4.1.1
+  origversion: 4.1.1-1
+  status: newest
+  summary: The Open Source toolkit for cryptography and Transport Layer Security (mingw-w64)
+  maintainers:
+    - pingplug@aur
+    - martchus@aur
   licenses:
     - Apache-2.0
 - repo: aur
@@ -1102,38 +1194,17 @@
   licenses:
     - Apache-2.0
 - repo: aur
-  srcname: android-x86-openssl
-  binname: android-x86-openssl
-  visiblename: android-x86-openssl
-  version: 4.1.1
-  origversion: 4.1.1-1
-  status: newest
-  summary: The Open Source toolkit for cryptography and Transport Layer Security (Android, x86)
+  srcname: compat-openssl10
+  binname: compat-openssl10
+  visiblename: compat-openssl10
+  version: 1.0.3
+  origversion: 1.0.3-7
+  status: legacy
+  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
   maintainers:
-    - martchus@aur
+    - quixoten@aur
   licenses:
-    - Apache-2.0
-- repo: slackware_current
-  subrepo: slackware
-  binname: openssl-solibs
-  visiblename: openssl-solibs
-  version: 3.5.10
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: aur
-  srcname: openssl-static
-  binname: openssl-static
-  visiblename: openssl-static
-  version: 4.1.1
-  origversion: 4.1.1-1
-  status: newest
-  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (with static libs)
-  maintainers:
-    - txtsd@aur
-  licenses:
-    - Apache-2.0
+    - openssl
 - repo: aur
   srcname: mingw-w64-openssl-3
   binname: mingw-w64-openssl-3
@@ -1146,30 +1217,17 @@
     - martchus@aur
   licenses:
     - Apache-2.0
-- repo: aur
-  srcname: openssl-git
-  binname: openssl-git
-  visiblename: openssl-git
-  version: 3.4.1.r1093.gba90c49125
-  origversion: 3.4.1.r1093.gba90c49125-1
-  status: rolling
-  summary: Toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols
-  maintainers:
-    - chocobo1@aur
+- repo: artix
+  subrepo: system
+  srcname: openssl-3
+  binname: openssl-3
+  visiblename: openssl-3
+  version: 3.5.10
+  origversion: 3.5.10-1
+  status: legacy
+  summary: The Open Source toolkit for cryptography and Transport Layer Security; Version 3.5 LTS
   licenses:
     - Apache-2.0
-- repo: aur
-  srcname: compat-openssl10
-  binname: compat-openssl10
-  visiblename: compat-openssl10
-  version: 1.0.3
-  origversion: 1.0.3-7
-  status: legacy
-  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
-  maintainers:
-    - quixoten@aur
-  licenses:
-    - openssl
 - repo: artix
   subrepo: system
   srcname: openssl
@@ -1179,17 +1237,6 @@
   origversion: 4.1.1-1
   status: newest
   summary: The Open Source toolkit for cryptography and Transport Layer Security
-  licenses:
-    - Apache-2.0
-- repo: artix
-  subrepo: system
-  srcname: openssl-3
-  binname: openssl-3
-  visiblename: openssl-3
-  version: 3.5.9
-  origversion: 3.5.9-2
-  status: legacy
-  summary: The Open Source toolkit for cryptography and Transport Layer Security; Version 3.5 LTS
   licenses:
     - Apache-2.0
 - repo: artix
@@ -1215,8 +1262,8 @@
     - openssl-debuginfo
     - openssl-debugsource
   visiblename: openssl
-  version: 3.5.9
-  origversion: 1:3.5.9-1.el9
+  version: 3.5.10
+  origversion: 1:3.5.10-1.el9
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   maintainers:
@@ -1238,8 +1285,30 @@
     - openssl-debugsource
   visiblename: openssl
   version: 3.5.9
+  origversion: 1:3.5.9-1.el9
+  status: legacy
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  maintainers:
+    - builder@centos.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: centos_stream_9
+  subrepo: BaseOS
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-libs
+    - openssl-devel
+    - openssl-perl
+    - openssl-fips-provider
+    - openssl-debuginfo
+    - openssl-debugsource
+  visiblename: openssl
+  version: 3.5.9
   origversion: 1:3.5.9-2.el9
-  status: outdated
+  status: legacy
   summary: Utilities from the general purpose cryptography library with TLS implementation
   maintainers:
     - builder@centos.org
@@ -1259,9 +1328,29 @@
     - openssl-debuginfo
     - openssl-debugsource
   visiblename: openssl
+  version: 3.5.10
+  origversion: 1:3.5.10-1.el10
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: centos_stream_10
+  subrepo: BaseOS
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-libs
+    - openssl-devel
+    - openssl-perl
+    - openssl-fips-provider
+    - openssl-debuginfo
+    - openssl-debugsource
+  visiblename: openssl
   version: 3.5.9
   origversion: 1:3.5.9-1.el10
-  status: outdated
+  status: legacy
   summary: Utilities from the general purpose cryptography library with TLS implementation
   maintainers:
     - builder@centos.org
@@ -1283,7 +1372,7 @@
   visiblename: openssl
   version: 3.5.9
   origversion: 1:3.5.9-2.el10
-  status: outdated
+  status: legacy
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
     - Apache-2.0
@@ -1291,78 +1380,89 @@
     - Unspecified
 - repo: chimera
   subrepo: main
-  srcname: openssl3
-  binname: openssl3
-  visiblename: openssl3
-  version: 3.6.5
-  origversion: 3.6.5-r0
-  status: outdated
+  srcname: openssl4
+  binname: openssl4
+  visiblename: openssl4
+  version: 4.1.1
+  origversion: 4.1.1-r0
+  status: newest
   summary: Toolkit for Secure Sockets Layer and Transport Layer Security
   licenses:
     - Apache-2.0
 - repo: chimera
   subrepo: main
-  srcname: openssl3
-  binname: openssl3-devel
-  visiblename: openssl3-devel
-  version: 3.6.5
-  origversion: 3.6.5-r0
-  status: outdated
+  srcname: openssl4
+  binname: openssl4-devel
+  visiblename: openssl4-devel
+  version: 4.1.1
+  origversion: 4.1.1-r0
+  status: newest
   summary: Toolkit for Secure Sockets Layer and Transport Layer Security (development files)
   licenses:
     - Apache-2.0
 - repo: chimera
   subrepo: main
-  srcname: openssl3
-  binname: openssl3-devel-man
-  visiblename: openssl3-devel-man
-  version: 3.6.5
-  origversion: 3.6.5-r0
-  status: outdated
+  srcname: openssl4
+  binname: openssl4-devel-man
+  visiblename: openssl4-devel-man
+  version: 4.1.1
+  origversion: 4.1.1-r0
+  status: newest
   summary: Toolkit for Secure Sockets Layer and Transport Layer Security (development files) (manual pages)
   licenses:
     - Apache-2.0
 - repo: chimera
   subrepo: main
-  srcname: openssl3
-  binname: openssl3-devel-static
-  visiblename: openssl3-devel-static
-  version: 3.6.5
-  origversion: 3.6.5-r0
-  status: outdated
+  srcname: openssl4
+  binname: openssl4-devel-static
+  visiblename: openssl4-devel-static
+  version: 4.1.1
+  origversion: 4.1.1-r0
+  status: newest
   summary: Toolkit for Secure Sockets Layer and Transport Layer Security (development files) (static libraries)
   licenses:
     - Apache-2.0
 - repo: chimera
   subrepo: main
-  srcname: openssl3
-  binname: openssl3-doc
-  visiblename: openssl3-doc
-  version: 3.6.5
-  origversion: 3.6.5-r0
-  status: outdated
+  srcname: openssl4
+  binname: openssl4-doc
+  visiblename: openssl4-doc
+  version: 4.1.1
+  origversion: 4.1.1-r0
+  status: newest
   summary: Toolkit for Secure Sockets Layer and Transport Layer Security (documentation)
   licenses:
     - Apache-2.0
 - repo: chimera
   subrepo: main
-  srcname: openssl3
-  binname: openssl3-libs
-  visiblename: openssl3-libs
-  version: 3.6.5
-  origversion: 3.6.5-r0
-  status: outdated
+  srcname: openssl4
+  binname: openssl4-legacy
+  visiblename: openssl4-legacy
+  version: 4.1.1
+  origversion: 4.1.1-r0
+  status: newest
+  summary: Toolkit for Secure Sockets Layer and Transport Layer Security (legacy provider)
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: main
+  srcname: openssl4
+  binname: openssl4-libs
+  visiblename: openssl4-libs
+  version: 4.1.1
+  origversion: 4.1.1-r0
+  status: newest
   summary: Toolkit for Secure Sockets Layer and Transport Layer Security (libraries)
   licenses:
     - Apache-2.0
 - repo: chimera
   subrepo: main
-  srcname: openssl3
-  binname: openssl3-man
-  visiblename: openssl3-man
-  version: 3.6.5
-  origversion: 3.6.5-r0
-  status: outdated
+  srcname: openssl4
+  binname: openssl4-man
+  visiblename: openssl4-man
+  version: 4.1.1
+  origversion: 4.1.1-r0
+  status: newest
   summary: Toolkit for Secure Sockets Layer and Transport Layer Security (manual pages)
   licenses:
     - Apache-2.0
@@ -1670,6 +1770,29 @@
     - sebastian@breakpoint.cc
   categories:
     - libs
+- repo: debian_14
+  subrepo: forky/main
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-provider-legacy
+    - openssl-provider-fips
+    - libssl3t64
+    - libcrypto3-udeb
+    - libssl3-udeb
+    - libssl-dev
+    - libssl-doc
+  visiblename: openssl
+  version: 3.6.5
+  origversion: 3.6.5-2
+  status: outdated
+  maintainers:
+    - pkg-openssl-devel@alioth-lists.debian.net
+    - christoph.martin@uni-mainz.de
+    - kurt@roeckx.be
+    - sebastian@breakpoint.cc
+  categories:
+    - libs
 - repo: debian_unstable
   subrepo: sid/main
   srcname: openssl
@@ -1797,15 +1920,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-libs
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 1.0.2p
-  origversion: null
-  status: legacy
-  vulnerable: true
 - repo: fedora_43
   subrepo: updates
   srcname: openssl
@@ -1842,6 +1956,48 @@
     - Apache-2.0
   categories:
     - Unspecified
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 3.5.9
+  origversion: null
+  status: outdated
+- repo: fedora_45
+  subrepo: release
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-libs
+    - openssl-devel
+    - openssl-perl
+  visiblename: openssl
+  version: 4.0.3
+  origversion: 1:4.0.3-1.fc45
+  status: legacy
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-libs
+    - openssl-devel
+    - openssl-perl
+  visiblename: openssl
+  version: 4.0.4
+  origversion: 1:4.0.4-1.fc45
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
 - repo: fedora_45
   subrepo: updates
   srcname: openssl3
@@ -1858,23 +2014,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: release
-  srcname: openssl
-  binnames:
-    - openssl
-    - openssl-libs
-    - openssl-devel
-    - openssl-perl
-  visiblename: openssl
-  version: 4.0.3
-  origversion: 1:4.0.3-1.fc45
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: openssl
@@ -1884,28 +2023,14 @@
     - openssl-devel
     - openssl-perl
   visiblename: openssl
-  version: 4.0.3
-  origversion: 1:4.0.3-1.fc46
+  version: 4.0.4
+  origversion: 1:4.0.4-1.fc46
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
-- repo: liguros_stable
-  srcname: dev-libs/openssl
-  visiblename: dev-libs/openssl
-  version: 3.1.9999
-  origversion: null
-  status: rolling
-  summary: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
-  maintainers:
-    - base-system@gentoo.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - dev-libs
-  vulnerable: true
 - repo: fedora_rawhide
   subrepo: development
   srcname: openssl3
@@ -1984,6 +2109,14 @@
     - Apache-2.0
   categories:
     - dev-libs
+- repo: gnuguix
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 3.5.9
+  origversion: null
+  status: outdated
+  summary: SSL/TLS implementation
 - repo: gentoo
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
@@ -2002,6 +2135,19 @@
   visiblename: dev-libs/openssl
   version: 4.1.1
   origversion: null
+  status: newest
+  summary: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
+  maintainers:
+    - base-system@gentoo.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - dev-libs
+- repo: gentoo
+  srcname: dev-libs/openssl
+  visiblename: dev-libs/openssl
+  version: 4.1.1
+  origversion: 4.1.1-r2
   status: newest
   summary: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
   maintainers:
@@ -2051,14 +2197,6 @@
   categories:
     - dev-libs
   vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 3.5.9
-  origversion: null
-  status: outdated
 - repo: gentoo
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
@@ -2086,18 +2224,10 @@
     - Apache-2.0
   categories:
     - dev-libs
-- repo: gnuguix
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 3.5.9
-  origversion: null
-  status: outdated
-  summary: SSL/TLS implementation
 - repo: haikuports_master
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
-  version: 3.5.9
+  version: 3.5.10
   origversion: null
   status: outdated
   categories:
@@ -2126,10 +2256,10 @@
 - repo: ibmi
   srcname: openssl
   binnames:
-    - openssl-devel-engine
-    - openssl-devel
-    - libopenssl3
     - openssl
+    - libopenssl3
+    - openssl-devel
+    - openssl-devel-engine
   visiblename: openssl
   version: 3.5.9
   origversion: 3.5.9-1
@@ -2153,7 +2283,7 @@
     - libssl-doc
   visiblename: openssl
   version: 3.6.5
-  origversion: 3.6.5-1
+  origversion: 3.6.5-2
   status: outdated
   maintainers:
     - pkg-openssl-devel@alioth-lists.debian.net
@@ -2164,19 +2294,6 @@
     - libs
 - repo: kaos
   subrepo: core
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 3.6.5
-  origversion: 3.6.5-1
-  status: outdated
-  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - Apache-2.0
-- repo: kaos_build
-  subrepo: build
   srcname: openssl
   binname: openssl
   visiblename: openssl
@@ -2197,17 +2314,6 @@
   status: outdated
   maintainers:
     - owen@owenrafferty.com
-- repo: manjaro_testing
-  subrepo: multilib
-  srcname: lib32-openssl
-  binname: lib32-openssl
-  visiblename: lib32-openssl
-  version: 4.1.1
-  origversion: 1:4.1.1-1
-  status: newest
-  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (32-bit)
-  licenses:
-    - Apache-2.0
 - repo: liguros_stable
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
@@ -2222,6 +2328,28 @@
   categories:
     - dev-libs
   vulnerable: true
+- repo: manjaro_testing
+  subrepo: multilib
+  srcname: lib32-openssl
+  binname: lib32-openssl
+  visiblename: lib32-openssl
+  version: 4.1.1
+  origversion: 1:4.1.1-1
+  status: newest
+  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (32-bit)
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: core
+  srcname: openssl-3
+  binname: openssl-3
+  visiblename: openssl-3
+  version: 3.5.10
+  origversion: 3.5.10-1
+  status: legacy
+  summary: The Open Source toolkit for cryptography and Transport Layer Security; Version 3.5 LTS
+  licenses:
+    - Apache-2.0
 - repo: liguros_stable
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
@@ -2250,6 +2378,28 @@
   categories:
     - dev-libs
   vulnerable: true
+- repo: manjaro_testing
+  subrepo: core
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 4.1.1
+  origversion: 4.1.1-1
+  status: newest
+  summary: The Open Source toolkit for cryptography and Transport Layer Security
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: multilib
+  srcname: lib32-openssl
+  binname: lib32-openssl
+  visiblename: lib32-openssl
+  version: 4.1.1
+  origversion: 1:4.1.1-1
+  status: newest
+  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (32-bit)
+  licenses:
+    - Apache-2.0
 - repo: liguros_stable
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
@@ -2268,6 +2418,20 @@
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
   version: 3.3.9999
+  origversion: null
+  status: rolling
+  summary: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
+  maintainers:
+    - base-system@gentoo.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - dev-libs
+  vulnerable: true
+- repo: liguros_stable
+  srcname: dev-libs/openssl
+  visiblename: dev-libs/openssl
+  version: 3.1.9999
   origversion: null
   status: rolling
   summary: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
@@ -2318,17 +2482,6 @@
     - Apache-2.0
   categories:
     - dev-libs
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: openssl-3
-  binname: openssl-3
-  visiblename: openssl-3
-  version: 3.5.10
-  origversion: 3.5.10-1
-  status: legacy
-  summary: The Open Source toolkit for cryptography and Transport Layer Security; Version 3.5 LTS
-  licenses:
-    - Apache-2.0
 - repo: liguros_develop
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
@@ -2372,9 +2525,9 @@
 - repo: liguros_develop
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
-  version: 4.1.9999
-  origversion: null
-  status: rolling
+  version: 4.1.1
+  origversion: 4.1.1-r2
+  status: newest
   summary: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
   maintainers:
     - base-system@gentoo.org
@@ -2382,7 +2535,6 @@
     - Apache-2.0
   categories:
     - dev-libs
-  vulnerable: true
 - repo: liguros_develop
   srcname: dev-libs/openssl
   visiblename: dev-libs/openssl
@@ -2396,6 +2548,20 @@
     - Apache-2.0
   categories:
     - dev-libs
+- repo: liguros_develop
+  srcname: dev-libs/openssl
+  visiblename: dev-libs/openssl
+  version: 4.1.9999
+  origversion: null
+  status: rolling
+  summary: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
+  maintainers:
+    - base-system@gentoo.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - dev-libs
+  vulnerable: true
 - repo: macports
   srcname: devel/openssl3
   binname: openssl3
@@ -2415,6 +2581,17 @@
     - devel
 - repo: manjaro_unstable
   subrepo: core
+  srcname: openssl-3
+  binname: openssl-3
+  visiblename: openssl-3
+  version: 3.5.10
+  origversion: 3.5.10-1
+  status: legacy
+  summary: The Open Source toolkit for cryptography and Transport Layer Security; Version 3.5 LTS
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: core
   srcname: openssl
   binname: openssl
   visiblename: openssl
@@ -2422,17 +2599,6 @@
   origversion: 4.1.1-1
   status: newest
   summary: The Open Source toolkit for cryptography and Transport Layer Security
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: multilib
-  srcname: lib32-openssl
-  binname: lib32-openssl
-  visiblename: lib32-openssl
-  version: 4.1.1
-  origversion: 1:4.1.1-1
-  status: newest
-  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (32-bit)
   licenses:
     - Apache-2.0
 - repo: macports
@@ -2505,39 +2671,17 @@
   categories:
     - System/Libraries
 - repo: manjaro_stable
-  subrepo: core
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 4.1.0
-  origversion: 4.1.0-1
-  status: outdated
-  summary: The Open Source toolkit for cryptography and Transport Layer Security
-  licenses:
-    - Apache-2.0
-- repo: manjaro_stable
-  subrepo: core
-  srcname: openssl-3
-  binname: openssl-3
-  visiblename: openssl-3
-  version: 3.5.9
-  origversion: 3.5.9-2
-  status: legacy
-  summary: The Open Source toolkit for cryptography and Transport Layer Security; Version 3.5 LTS
-  licenses:
-    - Apache-2.0
-- repo: manjaro_stable
   subrepo: multilib
   srcname: lib32-openssl
   binname: lib32-openssl
   visiblename: lib32-openssl
-  version: 4.1.0
-  origversion: 1:4.1.0-2
-  status: outdated
+  version: 4.1.1
+  origversion: 1:4.1.1-1
+  status: newest
   summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (32-bit)
   licenses:
     - Apache-2.0
-- repo: manjaro_testing
+- repo: manjaro_stable
   subrepo: core
   srcname: openssl-3
   binname: openssl-3
@@ -2546,6 +2690,17 @@
   origversion: 3.5.10-1
   status: legacy
   summary: The Open Source toolkit for cryptography and Transport Layer Security; Version 3.5 LTS
+  licenses:
+    - Apache-2.0
+- repo: manjaro_stable
+  subrepo: core
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 4.1.1
+  origversion: 4.1.1-1
+  status: newest
+  summary: The Open Source toolkit for cryptography and Transport Layer Security
   licenses:
     - Apache-2.0
 - repo: msys2_clang64
@@ -2593,17 +2748,6 @@
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: openssl
-  binname: openssl-docs
-  visiblename: openssl-docs
-  version: 4.1.1
-  origversion: 4.1.1-2
-  status: newest
-  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
-  licenses:
-    - spdx:Apache-2.0
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: openssl
   binname: libopenssl
   visiblename: libopenssl
   version: 4.1.1
@@ -2617,6 +2761,28 @@
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 4.1.1
+  origversion: 4.1.1-2
+  status: newest
+  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
+  licenses:
+    - spdx:Apache-2.0
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: openssl
+  binname: openssl-docs
+  visiblename: openssl-docs
+  version: 4.1.1
+  origversion: 4.1.1-2
+  status: newest
+  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
+  licenses:
+    - spdx:Apache-2.0
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: openssl
   binname: openssl-devel
   visiblename: openssl-devel
   version: 4.1.1
@@ -2627,17 +2793,6 @@
     - spdx:Apache-2.0
   categories:
     - development
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 4.1.1
-  origversion: 4.1.1-2
-  status: newest
-  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
-  licenses:
-    - spdx:Apache-2.0
 - repo: msys2_ucrt64
   srcname: mingw-w64-openssl
   binname: mingw-w64-ucrt-x86_64-openssl
@@ -2648,6 +2803,22 @@
   summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (mingw-w64)
   licenses:
     - spdx:Apache-2.0
+- repo: nix_stable_26_05
+  srcname: azure-sdk-for-cpp.openssl
+  visiblename: openssl
+  version: 3.6.5
+  origversion: null
+  status: legacy
+  summary: Cryptographic library that implements the SSL and TLS protocols
+  maintainers:
+    - theil.markus@gmail.com
+    - balsoft75@gmail.com
+    - andreas@rammhold.de
+    - pyrox@pyrox.dev
+  licenses:
+    - Apache-2.0
+  categories:
+    - azure-sdk-for-cpp
 - repo: nix_stable_26_05
   srcname: openssl
   visiblename: openssl
@@ -2705,22 +2876,6 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_05
-  srcname: azure-sdk-for-cpp.openssl
-  visiblename: openssl
-  version: 3.6.5
-  origversion: null
-  status: legacy
-  summary: Cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
-  licenses:
-    - Apache-2.0
-  categories:
-    - azure-sdk-for-cpp
-- repo: nix_stable_26_05
   srcname: openssl_3_5
   visiblename: openssl
   version: 3.5.10
@@ -2763,22 +2918,6 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_11
-  srcname: azure-sdk-for-cpp.openssl
-  visiblename: openssl
-  version: 3.5.9
-  origversion: null
-  status: legacy
-  summary: Cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
-  licenses:
-    - Apache-2.0
-  categories:
-    - azure-sdk-for-cpp
-- repo: nix_stable_26_11
   srcname: openssl
   visiblename: openssl
   version: 3.5.9
@@ -2834,6 +2973,22 @@
     - pyrox@pyrox.dev
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: azure-sdk-for-cpp.openssl
+  visiblename: openssl
+  version: 3.5.9
+  origversion: null
+  status: legacy
+  summary: Cryptographic library that implements the SSL and TLS protocols
+  maintainers:
+    - theil.markus@gmail.com
+    - balsoft75@gmail.com
+    - andreas@rammhold.de
+    - pyrox@pyrox.dev
+  licenses:
+    - Apache-2.0
+  categories:
+    - azure-sdk-for-cpp
 - repo: nix_stable_26_11
   srcname: openssl_4_1
   visiblename: openssl
@@ -2849,6 +3004,22 @@
   licenses:
     - Apache-2.0
 - repo: nix_unstable
+  srcname: azure-sdk-for-cpp.openssl
+  visiblename: openssl
+  version: 3.5.9
+  origversion: null
+  status: legacy
+  summary: Cryptographic library that implements the SSL and TLS protocols
+  maintainers:
+    - theil.markus@gmail.com
+    - balsoft75@gmail.com
+    - andreas@rammhold.de
+    - pyrox@pyrox.dev
+  licenses:
+    - Apache-2.0
+  categories:
+    - azure-sdk-for-cpp
+- repo: nix_unstable
   srcname: openssl
   visiblename: openssl
   version: 3.5.9
@@ -2877,55 +3048,11 @@
   licenses:
     - Apache-2.0
 - repo: nix_unstable
-  srcname: openssl_legacy
-  visiblename: openssl
-  version: 3.5.9
-  origversion: null
-  status: legacy
-  summary: Cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
-  licenses:
-    - Apache-2.0
-- repo: nix_unstable
-  srcname: openssl_oqs
-  visiblename: openssl
-  version: 3.5.9
-  origversion: null
-  status: legacy
-  summary: Cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
-  licenses:
-    - Apache-2.0
-- repo: nix_unstable
-  srcname: azure-sdk-for-cpp.openssl
-  visiblename: openssl
-  version: 3.5.9
-  origversion: null
-  status: legacy
-  summary: Cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
-  licenses:
-    - Apache-2.0
-  categories:
-    - azure-sdk-for-cpp
-- repo: nix_unstable
   srcname: openssl_4_1
   visiblename: openssl
-  version: 4.1.0
+  version: 4.1.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Cryptographic library that implements the SSL and TLS protocols
   maintainers:
     - theil.markus@gmail.com
@@ -2958,6 +3085,26 @@
     - tb@openbsd.org
   categories:
     - security
+- repo: pclinuxos
+  srcname: openssl
+  visiblename: openssl
+  version: 3.5.9
+  origversion: 3.5.9-1pclos2026
+  status: outdated
+  summary: Secure Sockets Layer communications libs & utils
+  categories:
+    - System/Libraries
+- repo: openindiana
+  subrepo: hipster
+  srcname: openssl
+  binname: library/security/openssl-3
+  visiblename: openssl
+  version: 3.5.10
+  origversion: null
+  status: outdated
+  summary: OpenSSL software library is a robust, commercial-grade, full-featured toolkit for general-purpose cryptography and secure communication
+  categories:
+    - System/Security
 - repo: openindiana
   subrepo: hipster
   srcname: openssl
@@ -2965,7 +3112,7 @@
   visiblename: openssl
   version: 3.5.9
   origversion: null
-  status: outdated
+  status: legacy
   summary: OpenSSL software library is a robust, commercial-grade, full-featured toolkit for general-purpose cryptography and secure communication
   categories:
     - System/Security
@@ -2975,6 +3122,31 @@
   binname: library/security/openssl-3/32
   visiblename: openssl
   version: 3.5.9
+  origversion: null
+  status: legacy
+  summary: OpenSSL software library is a robust, commercial-grade, full-featured toolkit for general-purpose cryptography and secure communication (32-bit)
+  categories:
+    - System/Security
+- repo: slitaz_i486
+  srcname: openssl
+  binname: libssl
+  visiblename: libssl
+  version: 3.5.9
+  origversion: null
+  status: outdated
+  summary: OpenSSL libraries.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - BSD
+  categories:
+    - security
+- repo: openindiana
+  subrepo: hipster
+  srcname: openssl
+  binname: library/security/openssl-3/32
+  visiblename: openssl
+  version: 3.5.10
   origversion: null
   status: outdated
   summary: OpenSSL software library is a robust, commercial-grade, full-featured toolkit for general-purpose cryptography and secure communication (32-bit)
@@ -3209,7 +3381,7 @@
 - repo: ptxdist
   srcname: openssl
   visiblename: openssl
-  version: 3.5.9
+  version: 3.5.10
   origversion: null
   status: outdated
   licenses:
@@ -3274,7 +3446,7 @@
     - libssl-doc
   visiblename: openssl
   version: 3.6.5
-  origversion: 3.6.5-1
+  origversion: 3.6.5-2
   status: outdated
   maintainers:
     - pkg-openssl-devel@alioth-lists.debian.net
@@ -3283,6 +3455,20 @@
     - sebastian@breakpoint.cc
   categories:
     - libs
+- repo: slitaz_i486
+  srcname: openssl
+  binname: libcrypto
+  visiblename: libcrypto
+  version: 3.5.9
+  origversion: null
+  status: outdated
+  summary: General purpose cryptographic shared library.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - BSD
+  categories:
+    - security
 - repo: ravenports
   srcname: openssl30
   binname: openssl30
@@ -3299,14 +3485,50 @@
   srcname: openssl4
   binname: openssl4
   visiblename: openssl4
-  version: 4.1.0
+  version: 4.1.1
   origversion: null
-  status: outdated
+  status: newest
   summary: SSL and crypto library
   maintainers:
     - fallback-mnt-ravenports@repology
   categories:
     - security
+- repo: slitaz_i486
+  srcname: openssl
+  binname: libcrypto-dev
+  visiblename: libcrypto-dev
+  version: 3.5.9
+  origversion: null
+  status: outdated
+  summary: General purpose cryptographic shared library devel files. (development files)
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - BSD
+  categories:
+    - development
+- repo: rocky_9
+  subrepo: BaseOS
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-libs
+    - openssl-devel
+    - openssl-perl
+    - openssl-fips-provider
+    - openssl-debuginfo
+    - openssl-debugsource
+  visiblename: openssl
+  version: 3.5.10
+  origversion: 1:3.5.10-1.el9_9
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  maintainers:
+    - releng@rockylinux.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
 - repo: rocky_9
   subrepo: BaseOS
   srcname: openssl
@@ -3321,7 +3543,7 @@
   visiblename: openssl
   version: 3.5.9
   origversion: 1:3.5.9-1.el9_9
-  status: outdated
+  status: legacy
   summary: Utilities from the general purpose cryptography library with TLS implementation
   maintainers:
     - releng@rockylinux.org
@@ -3391,6 +3613,24 @@
     - uglyside@yandex.ru
   licenses:
     - Apache-2.0
+- repo: slackware_current
+  subrepo: slackware
+  binname: openssl
+  visiblename: openssl
+  version: 3.5.10
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware_current
+  subrepo: slackware
+  binname: openssl-solibs
+  visiblename: openssl-solibs
+  version: 3.5.10
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
 - repo: slitaz_i486
   srcname: openssl
   binname: openssl
@@ -3399,48 +3639,6 @@
   origversion: null
   status: outdated
   summary: Open source Secure Sockets Layer.
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - BSD
-  categories:
-    - security
-- repo: slitaz_i486
-  srcname: openssl
-  binname: libcrypto
-  visiblename: libcrypto
-  version: 3.5.9
-  origversion: null
-  status: outdated
-  summary: General purpose cryptographic shared library.
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - BSD
-  categories:
-    - security
-- repo: slitaz_i486
-  srcname: openssl
-  binname: libcrypto-dev
-  visiblename: libcrypto-dev
-  version: 3.5.9
-  origversion: null
-  status: outdated
-  summary: General purpose cryptographic shared library devel files. (development files)
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - BSD
-  categories:
-    - development
-- repo: slitaz_i486
-  srcname: openssl
-  binname: libssl
-  visiblename: libssl
-  version: 3.5.9
-  origversion: null
-  status: outdated
-  summary: OpenSSL libraries.
   maintainers:
     - pascal.bellard@slitaz.org
   licenses:
@@ -3618,9 +3816,9 @@
 - repo: spack
   srcname: openssl
   visiblename: openssl
-  version: 4.1.0
+  version: 4.1.1
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - alexanderrichert-noaa@spack
   licenses:
@@ -3686,10 +3884,20 @@
   srcname: openssl
   binname: openssl
   visiblename: openssl
-  version: 3.6.5
-  origversion: 1:3.6.5
-  status: outdated
+  version: 4.1.1
+  origversion: 1:4.1.1
+  status: newest
   summary: Library implementing the SSL and TLS protocols as well as general purpose cryptography functions
+  maintainers:
+    - termux@github
+- repo: termux
+  srcname: openssl3
+  binname: openssl3
+  visiblename: openssl3
+  version: 3.6.5
+  origversion: null
+  status: legacy
+  summary: OpenSSL 3.x libraries for programs not yet using OpenSSL 4
   maintainers:
     - termux@github
 - repo: ubuntu_26_10
@@ -3736,15 +3944,6 @@
     - sebastian@breakpoint.cc
   categories:
     - utils
-- repo: xrepo
-  srcname: openssl
-  visiblename: openssl
-  version: 1.1.0-l
-  origversion: null
-  status: legacy
-  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
-  licenses:
-    - Apache-2.0
 - repo: vcpkg
   srcname: openssl
   visiblename: openssl
@@ -3837,7 +4036,7 @@
   version: 4.1.1
   origversion: 4.1.1-1
   status: newest
-  summary: Management tools and libraries relating to cryptography
+  summary: The Open Source toolkit for cryptography and Transport Layer Security
   maintainers:
     - wonkru-dev@proton.me
 - repo: wikidata
@@ -3849,6 +4048,15 @@
   summary: open-source implementation of the SSL and TLS protocols
   licenses:
     - Apache License 2.0
+- repo: xrepo
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.0-l
+  origversion: null
+  status: legacy
+  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+  licenses:
+    - Apache-2.0
 - repo: xrepo
   srcname: openssl3
   visiblename: openssl3
@@ -3879,20 +4087,6 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 0.9.8w
-  origversion: 0.9.8w-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 0.9.8x
-  origversion: 0.9.8x-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
   version: 0.9.8y
   origversion: 0.9.8y-1
   status: legacy
@@ -3900,50 +4094,17 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 0.9.8za
-  origversion: 0.9.8za-1
+  version: 1.0.0a
+  origversion: 1.0.0a-1
   status: legacy
   vulnerable: true
-- repo: aix_osp
+- repo: hpux_11_31
+  subrepo: ia64_64
   srcname: openssl
+  binname: openssl
   visiblename: openssl
-  version: 0.9.8zb
-  origversion: 0.9.8zb-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 0.9.8zc
-  origversion: 0.9.8zc-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 0.9.8zd
-  origversion: 0.9.8zd-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 0.9.8ze
-  origversion: 0.9.8ze-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 0.9.8zf
-  origversion: 0.9.8zf-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 0.9.8zh
-  origversion: 0.9.8zh-1
+  version: 1.0.2p
+  origversion: null
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3960,32 +4121,73 @@
   origversion: 1.0.0-1
   status: legacy
   vulnerable: true
-- repo: aix_osp
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 1.0.2u
+  origversion: null
+  status: outdated
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 3.0.21
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: ibmi
   srcname: openssl
   visiblename: openssl
-  version: 1.0.0a
-  origversion: 1.0.0a-1
+  version: 1.0.2t
+  origversion: 1.0.2t-1
+  status: outdated
+  summary: Open Source SSL/TLS toolkit
+  licenses:
+    - OpenSSL
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: ibmi
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.1w
+  origversion: 1.1.1w-1
+  status: outdated
+  summary: Open Source SSL/TLS toolkit
+  licenses:
+    - OpenSSL
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: openssl
+  visiblename: openssl
+  version: 1.1.1m
+  origversion: null
   status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: openssl-solibs
+  visiblename: openssl-solibs
+  version: 1.1.1m
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
   vulnerable: true
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.0d
-  origversion: 1.0.0d-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0e
-  origversion: 1.0.0e-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0f
-  origversion: 1.0.0f-1
+  version: 1.0.2r
+  origversion: 1.0.2r-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3998,92 +4200,15 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.0h
-  origversion: 1.0.0h-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0i
-  origversion: 1.0.0i-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0j
-  origversion: 1.0.0j-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0k
-  origversion: 1.0.0k-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0l
-  origversion: 1.0.0l-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0m
-  origversion: 1.0.0m-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0n
-  origversion: 1.0.0n-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0s
-  origversion: 1.0.0s-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0p
-  origversion: 1.0.0p-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0r
-  origversion: 1.0.0r-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0t
-  origversion: 1.0.0t-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0t
-  origversion: 1.0.0t-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
   version: 1.0.0t
   origversion: 1.0.0t-3
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2s
+  origversion: 1.0.2s-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -4138,6 +4263,83 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
+  version: 1.0.0p
+  origversion: 1.0.0p-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0q
+  origversion: 1.0.0q-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0r
+  origversion: 1.0.0r-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0d
+  origversion: 1.0.0d-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0e
+  origversion: 1.0.0e-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0i
+  origversion: 1.0.0i-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0j
+  origversion: 1.0.0j-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0l
+  origversion: 1.0.0l-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0m
+  origversion: 1.0.0m-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0n
+  origversion: 1.0.0n-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.0o
+  origversion: 1.0.0o-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
   version: 1.0.1g
   origversion: 1.0.1g-1
   status: legacy
@@ -4152,13 +4354,6 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.1i
-  origversion: 1.0.1i-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
   version: 1.0.1j
   origversion: 1.0.1j-1
   status: legacy
@@ -4166,8 +4361,8 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.1l
-  origversion: 1.0.1l-1
+  version: 1.0.1k
+  origversion: 1.0.1k-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -4215,6 +4410,20 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
+  version: 1.0.1t
+  origversion: 1.0.1t-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2t
+  origversion: 1.0.2t-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
   version: 1.0.1u
   origversion: 1.0.1u-1
   status: legacy
@@ -4229,15 +4438,15 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.2h
-  origversion: 1.0.2h-1
-  status: legacy
+  version: 1.0.2u
+  origversion: 1.0.2u-1
+  status: outdated
   vulnerable: true
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.2i
-  origversion: 1.0.2i-1
+  version: 1.0.2h
+  origversion: 1.0.2h-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -4257,22 +4466,8 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.2k
-  origversion: 1.0.2k-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2l
-  origversion: 1.0.2l-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2n
-  origversion: 1.0.2n-1
+  version: 1.0.2m
+  origversion: 1.0.2m-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -4285,86 +4480,14 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 1.0.2p
-  origversion: 1.0.2p-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
   version: 1.0.2q
   origversion: 1.0.2q-1
   status: legacy
   vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2r
-  origversion: 1.0.2r-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2s
-  origversion: 1.0.2s-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2t
-  origversion: 1.0.2t-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2u
-  origversion: 1.0.2u-1
-  status: outdated
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 1.0.2p
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 1.0.2u
-  origversion: null
-  status: outdated
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 3.0.21
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: pclinuxos
-  srcname: openssl0.9.8
-  visiblename: openssl0.9.8
-  version: 0.9.8r
-  origversion: 0.9.8r-1pclos2020
-  status: outdated
-  summary: Secure Sockets Layer communications libs & utils
-  categories:
-    - System/Libraries
-  vulnerable: true
-- repo: slackware64_15_0
+- repo: slackwarearm_15_0
   subrepo: patches
-  binname: openssl-solibs
-  visiblename: openssl-solibs
+  binname: openssl
+  visiblename: openssl
   version: 1.1.1zh
   origversion: null
   status: outdated
@@ -4381,66 +4504,12 @@
   maintainers:
     - volkerdi@slackware.com
   vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: openssl
-  visiblename: openssl
-  version: 1.1.1m
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: openssl-solibs
-  visiblename: openssl-solibs
-  version: 1.1.1m
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: patches
-  binname: openssl
-  visiblename: openssl
-  version: 1.1.1zh
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
 - repo: amazon_1
   subrepo: updates
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-16.156.amzn1
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.23
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.22
+  origversion: 1:1.0.2k-16.152.amzn1
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -4453,116 +4522,7 @@
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-16.158.amzn1
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-16.159.amzn1
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-16.162.amzn1
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.15
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.16
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.17
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: aixtoolbox
-  srcname: openssl
-  visiblename: openssl
-  version: 0.9.7l
-  origversion: 0.9.7l-2
-  status: outdated
-  summary: Secure Sockets Layer and cryptography libraries and tools
-  licenses:
-    - OpenSSL License
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: crux_37
-  subrepo: contrib
-  srcname: openssl11
-  visiblename: openssl11
-  version: 1.1.1w
-  origversion: null
-  status: outdated
-  summary: Secure Sockets Layer and Transport Layer Security tools
-  maintainers:
-    - tbier@posteo.de
-  vulnerable: true
-- repo: amazon_2
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.2
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.20
+  origversion: 1:1.0.2k-16.153.amzn1
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -4588,15 +4548,44 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 0.9.8s
-  origversion: 0.9.8s-1
+  version: 0.9.8za
+  origversion: 0.9.8za-1
   status: legacy
   vulnerable: true
-- repo: amazon_2
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8zb
+  origversion: 0.9.8zb-1
+  status: legacy
+  vulnerable: true
+- repo: gnuguix
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 1.1.1w
+  origversion: null
+  status: outdated
+  summary: SSL/TLS implementation
+  vulnerable: true
+- repo: aixtoolbox
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.7l
+  origversion: 0.9.7l-2
+  status: outdated
+  summary: Secure Sockets Layer and cryptography libraries and tools
+  licenses:
+    - OpenSSL License
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.21
+  origversion: 1:1.0.2k-16.154.amzn1
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -4604,16 +4593,13 @@
   categories:
     - System Environment/Libraries
   vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: compat-openssl10
-  visiblename: compat-openssl10
-  version: 1.0.2o
-  origversion: 1:1.0.2o-4.el8_10.2
+- repo: amazon_2
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-24.amzn2.0.15
   status: outdated
-  summary: Compatibility version of the OpenSSL library
-  maintainers:
-    - packager@almalinux.org
+  summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
     - OpenSSL
   categories:
@@ -4624,7 +4610,33 @@
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-13.111.amzn1
+  origversion: 1:1.0.2k-16.155.amzn1
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-16.156.amzn1
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-16.158.amzn1
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -4635,23 +4647,60 @@
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 0.9.8t
-  origversion: 0.9.8t-1
+  version: 0.9.8x
+  origversion: 0.9.8x-1
+  status: legacy
+  vulnerable: true
+- repo: amazon_1
+  subrepo: main
+  srcname: openssl098e
+  visiblename: openssl098e
+  version: 0.9.8e
+  origversion: 0.9.8e-29.19.amzn1
+  status: outdated
+  summary: A compatibility version of a general cryptography and TLS library
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8zc
+  origversion: 0.9.8zc-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: openssl
   visiblename: openssl
-  version: 0.9.8u
-  origversion: 0.9.8u-1
+  version: 0.9.8zd
+  origversion: 0.9.8zd-1
   status: legacy
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: openssl
   visiblename: openssl
-  version: 0.9.8v
-  origversion: 0.9.8v-1
-  status: legacy
+  version: 1.0.2k
+  origversion: 1:1.0.2k-24.amzn2.0.13
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-24.amzn2.0.14
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
   vulnerable: true
 - repo: adelie_current
   subrepo: system
@@ -4666,6 +4715,34 @@
     - awilfox@adelielinux.org
   licenses:
     - OpenSSL
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8ze
+  origversion: 0.9.8ze-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8zf
+  origversion: 0.9.8zf-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8zg
+  origversion: 0.9.8zg-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8zh
+  origversion: 0.9.8zh-1
+  status: legacy
   vulnerable: true
 - repo: adelie_current
   subrepo: system
@@ -4708,20 +4785,6 @@
     - awilfox@adelielinux.org
   licenses:
     - OpenSSL
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0b
-  origversion: 1.0.0b-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.0c
-  origversion: 1.0.0c-1
-  status: legacy
   vulnerable: true
 - repo: adelie_current
   subrepo: system
@@ -4828,6 +4891,56 @@
   origversion: 0.9.8r-1
   status: legacy
   vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8s
+  origversion: 0.9.8s-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8t
+  origversion: 0.9.8t-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8u
+  origversion: 0.9.8u-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8v
+  origversion: 0.9.8v-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: openssl
+  visiblename: openssl
+  version: 0.9.8w
+  origversion: 0.9.8w-1
+  status: legacy
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: compat-openssl10
+  visiblename: compat-openssl10
+  version: 1.0.2o
+  origversion: 1:1.0.2o-4.el8_10.2
+  status: outdated
+  summary: Compatibility version of the OpenSSL library
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
 - repo: almalinux_8
   subrepo: AppStream
   srcname: compat-openssl10
@@ -4872,6 +4985,15 @@
     - OpenSSL
   categories:
     - System Environment/Libraries
+  vulnerable: true
+- repo: gnuguix
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 3.0.19
+  origversion: null
+  status: legacy
+  summary: SSL/TLS implementation
   vulnerable: true
 - repo: almalinux_8
   subrepo: BaseOS
@@ -5224,46 +5346,18 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: openssl
-  binname: libcrypto3
-  visiblename: libcrypto3
-  version: 3.1.8
-  origversion: 3.1.8-r1
-  status: outdated
-  summary: Crypto library from openssl
-  maintainers:
-    - ariadne@dereferenced.org
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: amazon_1
   subrepo: updates
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-16.146.amzn1
+  origversion: 1:1.0.2k-12.109.amzn1
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
     - OpenSSL
   categories:
     - System Environment/Libraries
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: openssl
-  binname: libssl3
-  visiblename: libssl3
-  version: 3.1.8
-  origversion: 3.1.8-r1
-  status: outdated
-  summary: SSL shared libraries
-  maintainers:
-    - ariadne@dereferenced.org
-  licenses:
-    - Apache-2.0
   vulnerable: true
 - repo: alpine_3_19
   subrepo: main
@@ -5335,6 +5429,73 @@
   licenses:
     - Apache-2.0
   vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: openssl
+  binname: libcrypto3
+  visiblename: libcrypto3
+  version: 3.1.8
+  origversion: 3.1.8-r1
+  status: outdated
+  summary: Crypto library from openssl
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: openssl
+  binname: libssl3
+  visiblename: libssl3
+  version: 3.1.8
+  origversion: 3.1.8-r1
+  status: outdated
+  summary: SSL shared libraries
+  maintainers:
+    - ariadne@dereferenced.org
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-12.110.amzn1
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-13.111.amzn1
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-16.146.amzn1
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
 - repo: amazon_1
   subrepo: updates
   srcname: openssl
@@ -5374,58 +5535,6 @@
   categories:
     - System Environment/Libraries
   vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-16.152.amzn1
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-16.153.amzn1
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-16.154.amzn1
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2k
-  origversion: 1:1.0.2k-16.155.amzn1
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
 - repo: alt_p11
   srcname: openssl1.1
   binnames:
@@ -5449,7 +5558,7 @@
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.1
+  origversion: 1:1.0.2k-19.amzn2.0.8
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -5466,7 +5575,7 @@
     - libssl1.1-debuginfo
   visiblename: openssl1.1
   version: 1.1.1w
-  origversion: 1.1.1w-alt4
+  origversion: 1.1.1w-alt5
   status: outdated
   summary: OpenSSL - Secure Sockets Layer and cryptography shared libraries and tools
   maintainers:
@@ -5490,24 +5599,11 @@
     - System Environment/Libraries
   vulnerable: true
 - repo: amazon_1
-  subrepo: main
-  srcname: openssl098e
-  visiblename: openssl098e
-  version: 0.9.8e
-  origversion: 0.9.8e-29.19.amzn1
-  status: outdated
-  summary: A compatibility version of a general cryptography and TLS library
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_1
   subrepo: updates
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-12.109.amzn1
+  origversion: 1:1.0.2k-16.159.amzn1
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -5520,7 +5616,7 @@
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-12.110.amzn1
+  origversion: 1:1.0.2k-16.162.amzn1
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -5740,7 +5836,7 @@
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-19.amzn2.0.8
+  origversion: 1:1.0.2k-19.amzn2.0.9
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -5752,7 +5848,7 @@
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-19.amzn2.0.9
+  origversion: 1:1.0.2k-24.amzn2.0.1
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -5800,7 +5896,7 @@
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.13
+  origversion: 1:1.0.2k-24.amzn2.0.16
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -5812,7 +5908,67 @@
   srcname: openssl
   visiblename: openssl
   version: 1.0.2k
-  origversion: 1:1.0.2k-24.amzn2.0.14
+  origversion: 1:1.0.2k-24.amzn2.0.17
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-24.amzn2.0.2
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-24.amzn2.0.20
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-24.amzn2.0.21
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-24.amzn2.0.22
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2k
+  origversion: 1:1.0.2k-24.amzn2.0.23
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -6398,6 +6554,26 @@
     - kurt@roeckx.be
     - sebastian@breakpoint.cc
   vulnerable: true
+- repo: apertis_v2025
+  subrepo: v2025-security/target
+  srcname: openssl
+  binnames:
+    - openssl
+    - libssl3
+    - libcrypto3-udeb
+    - libssl3-udeb
+    - libssl-dev
+    - libssl-doc
+  visiblename: openssl
+  version: 3.0.22
+  origversion: 3.0.22-1~deb12u2+apertis0
+  status: outdated
+  maintainers:
+    - pkg-openssl-devel@alioth-lists.debian.net
+    - christoph.martin@uni-mainz.de
+    - kurt@roeckx.be
+    - sebastian@breakpoint.cc
+  vulnerable: true
 - repo: apertis_v2026
   subrepo: v2026/target
   srcname: openssl
@@ -6443,17 +6619,17 @@
     - sebastian@breakpoint.cc
   vulnerable: true
 - repo: aur
-  srcname: lib32-openssl-1.0
-  binname: lib32-openssl-1.0
-  visiblename: lib32-openssl-1.0
+  srcname: openssl-1.0
+  binname: openssl-1.0
+  visiblename: openssl-1.0
   version: 1.0.2.u
-  origversion: 1.0.2.u-4
-  status: outdated
+  origversion: 1.0.2.u-7
+  status: legacy
   summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
   maintainers:
-    - jorgicio@aur
+    - nns@aur
   licenses:
-    - custom:BSD
+    - openssl
   vulnerable: true
 - repo: aur
   srcname: mingw-w64-openssl-1.0
@@ -6469,41 +6645,30 @@
     - custom:BSD
   vulnerable: true
 - repo: aur
-  srcname: openssl-1.0
-  binname: openssl-1.0
-  visiblename: openssl-1.0
+  srcname: lib32-openssl-1.0
+  binname: lib32-openssl-1.0
+  visiblename: lib32-openssl-1.0
   version: 1.0.2.u
-  origversion: 1.0.2.u-7
-  status: legacy
+  origversion: 1.0.2.u-4
+  status: outdated
   summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
   maintainers:
-    - nns@aur
+    - jorgicio@aur
   licenses:
-    - openssl
+    - custom:BSD
   vulnerable: true
 - repo: aur
-  srcname: lib32-openssl-1.1
-  binname: lib32-openssl-1.1
-  visiblename: lib32-openssl-1.1
+  srcname: openssl-1.1
+  binname: openssl-1.1
+  visiblename: openssl-1.1
   version: 1.1.1.w
-  origversion: 1.1.1.w-5
+  origversion: 1.1.1.w-15
   status: outdated
   summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
   maintainers:
-    - hurricanepootis@aur
+    - the-k@aur
   licenses:
     - openssl
-  vulnerable: true
-- repo: crux_37
-  subrepo: compat-32
-  srcname: openssl-32
-  visiblename: openssl-32
-  version: 3.5.0
-  origversion: null
-  status: outdated
-  summary: Secure Sockets Layer and Transport Layer Security tools
-  maintainers:
-    - compat-32-ports@crux.nu
   vulnerable: true
 - repo: aur
   srcname: mingw-w64-openssl-1.1
@@ -6519,15 +6684,15 @@
     - BSD
   vulnerable: true
 - repo: aur
-  srcname: openssl-1.1
-  binname: openssl-1.1
-  visiblename: openssl-1.1
+  srcname: lib32-openssl-1.1
+  binname: lib32-openssl-1.1
+  visiblename: lib32-openssl-1.1
   version: 1.1.1.w
-  origversion: 1.1.1.w-14
+  origversion: 1.1.1.w-5
   status: outdated
   summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
   maintainers:
-    - the-k@aur
+    - hurricanepootis@aur
   licenses:
     - openssl
   vulnerable: true
@@ -6710,6 +6875,16 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: slackware_15_0
+  subrepo: slackware
+  binname: openssl-solibs
+  visiblename: openssl-solibs
+  version: 1.1.1m
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
 - repo: centos_8
   subrepo: BaseOS
   srcname: openssl
@@ -6800,6 +6975,16 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: chromebrew
+  srcname: openssl111
+  visiblename: openssl111
+  version: 1.1.1w
+  origversion: null
+  status: outdated
+  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
+  licenses:
+    - openssl
+  vulnerable: true
 - repo: centos_stream_8
   subrepo: BaseOS
   srcname: openssl
@@ -6859,17 +7044,6 @@
     - OpenSSL and ASL 2.0
   categories:
     - Unspecified
-  vulnerable: true
-- repo: crux_37
-  subrepo: compat-32
-  srcname: openssl11-32
-  visiblename: openssl11-32
-  version: 1.1.1w
-  origversion: null
-  status: outdated
-  summary: Secure Sockets Layer and Transport Layer Security tools
-  maintainers:
-    - compat-32-ports@crux.nu
   vulnerable: true
 - repo: centos_stream_8
   subrepo: BaseOS
@@ -7007,6 +7181,16 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: scoop
+  subrepo: main
+  binname: openssl-lts-light
+  visiblename: openssl-lts-light
+  version: 3.0.22
+  origversion: null
+  status: outdated
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: compat-openssl11
@@ -7023,29 +7207,6 @@
     - builder@centos.org
   licenses:
     - OpenSSL and ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_9
-  subrepo: BaseOS
-  srcname: openssl
-  binnames:
-    - openssl
-    - openssl-libs
-    - openssl-devel
-    - openssl-perl
-    - openssl-fips-provider
-    - openssl-debuginfo
-    - openssl-debugsource
-  visiblename: openssl
-  version: 3.5.7
-  origversion: 1:3.5.7-2.el9
-  status: legacy
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  maintainers:
-    - builder@centos.org
-  licenses:
-    - Apache-2.0
   categories:
     - Unspecified
   vulnerable: true
@@ -7108,29 +7269,6 @@
     - openssl-debugsource
   visiblename: openssl
   version: 3.5.7
-  origversion: 1:3.5.7-2.el10
-  status: legacy
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  maintainers:
-    - builder@centos.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_10
-  subrepo: BaseOS
-  srcname: openssl
-  binnames:
-    - openssl
-    - openssl-libs
-    - openssl-devel
-    - openssl-perl
-    - openssl-fips-provider
-    - openssl-debuginfo
-    - openssl-debugsource
-  visiblename: openssl
-  version: 3.5.7
   origversion: 1:3.5.7-3.el10
   status: legacy
   summary: Utilities from the general purpose cryptography library with TLS implementation
@@ -7164,15 +7302,25 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: openssl
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-libs
+    - openssl-devel
+    - openssl-perl
+    - openssl-debuginfo
+    - openssl-debugsource
   visiblename: openssl
-  version: 1.1.1m
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
+  version: 3.0.7
+  origversion: 1:3.0.7-6.el9_2
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: chocolatey
   binname: OpenSSL.Light
@@ -7186,16 +7334,6 @@
   srcname: musl_openssl
   visiblename: musl_openssl
   version: 3.0.10
-  origversion: null
-  status: outdated
-  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
-  licenses:
-    - openssl
-  vulnerable: true
-- repo: chromebrew
-  srcname: openssl111
-  visiblename: openssl111
-  version: 1.1.1w
   origversion: null
   status: outdated
   summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security
@@ -7220,6 +7358,39 @@
   maintainers:
     - core-ports@crux.nu
   vulnerable: true
+- repo: crux_37
+  subrepo: compat-32
+  srcname: openssl-32
+  visiblename: openssl-32
+  version: 3.5.0
+  origversion: null
+  status: outdated
+  summary: Secure Sockets Layer and Transport Layer Security tools
+  maintainers:
+    - compat-32-ports@crux.nu
+  vulnerable: true
+- repo: crux_37
+  subrepo: compat-32
+  srcname: openssl11-32
+  visiblename: openssl11-32
+  version: 1.1.1w
+  origversion: null
+  status: outdated
+  summary: Secure Sockets Layer and Transport Layer Security tools
+  maintainers:
+    - compat-32-ports@crux.nu
+  vulnerable: true
+- repo: crux_37
+  subrepo: contrib
+  srcname: openssl11
+  visiblename: openssl11
+  version: 1.1.1w
+  origversion: null
+  status: outdated
+  summary: Secure Sockets Layer and Transport Layer Security tools
+  maintainers:
+    - tbier@posteo.de
+  vulnerable: true
 - repo: crux_38
   subrepo: compat-32
   srcname: openssl11-32
@@ -7241,6 +7412,19 @@
   summary: Secure Sockets Layer and Transport Layer Security tools
   maintainers:
     - tbier@posteo.de
+  vulnerable: true
+- repo: cygwin
+  srcname: openssl10
+  binname: libssl1.0-devel
+  visiblename: libssl1.0-devel
+  version: 1.0.2u+za
+  origversion: 1.0.2u+za-1
+  status: outdated
+  summary: A general purpose cryptography toolkit with TLS implementation
+  maintainers:
+    - achim.gratz@cygwin
+  categories:
+    - Libs
   vulnerable: true
 - repo: cygwin
   srcname: mingw64-i686-openssl
@@ -7306,19 +7490,6 @@
   srcname: openssl10
   binname: libssl1.0
   visiblename: libssl1.0
-  version: 1.0.2u+za
-  origversion: 1.0.2u+za-1
-  status: outdated
-  summary: A general purpose cryptography toolkit with TLS implementation
-  maintainers:
-    - achim.gratz@cygwin
-  categories:
-    - Libs
-  vulnerable: true
-- repo: cygwin
-  srcname: openssl10
-  binname: libssl1.0-devel
-  visiblename: libssl1.0-devel
   version: 1.0.2u+za
   origversion: 1.0.2u+za-1
   status: outdated
@@ -7497,15 +7668,18 @@
   categories:
     - libs
   vulnerable: true
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: openssl-solibs
-  visiblename: openssl-solibs
-  version: 1.1.1m
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.1k
+  origversion: 1:1.1.1k-7.el8_6
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL and ASL 2.0
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: debian_14
   subrepo: forky/main
@@ -7531,32 +7705,6 @@
   categories:
     - libs
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: compat-openssl10
-  visiblename: compat-openssl10
-  version: 1.0.2o
-  origversion: 1:1.0.2o-3.el8
-  status: outdated
-  summary: Compatibility version of the OpenSSL library
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: compat-openssl10
-  visiblename: compat-openssl10
-  version: 1.0.2o
-  origversion: 1:1.0.2o-4.el8_6
-  status: outdated
-  summary: Compatibility version of the OpenSSL library
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
 - repo: debian_unstable
   subrepo: sid/main
   srcname: openssl
@@ -7581,6 +7729,23 @@
   categories:
     - libs
   vulnerable: true
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: compat-openssl11
+  binnames:
+    - compat-openssl11
+    - compat-openssl11-debuginfo
+    - compat-openssl11-debugsource
+  visiblename: compat-openssl11
+  version: 1.1.1k
+  origversion: 1:1.1.1k-4.el9_0
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL and ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: debian_experimental
   subrepo: experimental/main
   srcname: openssl
@@ -7604,6 +7769,19 @@
     - sebastian@breakpoint.cc
   categories:
     - libs
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.1k
+  origversion: 1:1.1.1k-9.el8_7
+  status: outdated
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - OpenSSL and ASL 2.0
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: deepin_23
   subrepo: main
@@ -7647,6 +7825,16 @@
     - kurt@roeckx.be
     - sebastian@breakpoint.cc
   vulnerable: true
+- repo: slackware_15_0
+  subrepo: patches
+  binname: openssl
+  visiblename: openssl
+  version: 1.1.1zh
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
 - repo: devuan_4_0
   subrepo: chimaera/main
   srcname: openssl
@@ -7677,19 +7865,6 @@
   origversion: 1.1.1g-5
   status: outdated
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: openssl-3
-  visiblename: openssl-3
-  version: 3.0.8
-  origversion: 3.0.8-150500.5.39.1
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: epel_7
   srcname: openssl11
   visiblename: openssl11
@@ -7713,6 +7888,32 @@
     - Apache-2.0
   categories:
     - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: compat-openssl10
+  visiblename: compat-openssl10
+  version: 1.0.2o
+  origversion: 1:1.0.2o-3.el8
+  status: outdated
+  summary: Compatibility version of the OpenSSL library
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: compat-openssl10
+  visiblename: compat-openssl10
+  version: 1.0.2o
+  origversion: 1:1.0.2o-4.el8_6
+  status: outdated
+  summary: Compatibility version of the OpenSSL library
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
   vulnerable: true
 - repo: eurolinux_8
   subrepo: appstream
@@ -7818,32 +8019,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: openssl
-  visiblename: openssl
-  version: 1.1.1k
-  origversion: 1:1.1.1k-7.el8_6
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL and ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: openssl
-  visiblename: openssl
-  version: 1.1.1k
-  origversion: 1:1.1.1k-9.el8_7
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL and ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: eurolinux_9
   subrepo: appstream
   srcname: compat-openssl11
@@ -7854,36 +8029,6 @@
   visiblename: compat-openssl11
   version: 1.1.1k
   origversion: 1:1.1.1k-3.el9
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - OpenSSL and ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: openssl_legacy
-  visiblename: openssl
-  version: 3.6.2
-  origversion: null
-  status: outdated
-  summary: Cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-    - ulrik.strid@outlook.com
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: compat-openssl11
-  binnames:
-    - compat-openssl11
-    - compat-openssl11-debuginfo
-    - compat-openssl11-debugsource
-  visiblename: compat-openssl11
-  version: 1.1.1k
-  origversion: 1:1.1.1k-4.el9_0
   status: outdated
   summary: Utilities from the general purpose cryptography library with TLS implementation
   licenses:
@@ -8028,6 +8173,19 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: openssl-1_0_0
+  visiblename: openssl-1_0_0
+  version: 1.0.2p
+  origversion: 1.0.2p-150000.3.76.1
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - OpenSSL
+  categories:
+    - Productivity/Networking/Security
+  vulnerable: true
 - repo: eurolinux_9
   subrepo: baseos
   srcname: openssl
@@ -8047,15 +8205,6 @@
     - ASL 2.0
   categories:
     - Unspecified
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 1.0.2l
-  origversion: null
-  status: legacy
   vulnerable: true
 - repo: eurolinux_9
   subrepo: baseos
@@ -8217,26 +8366,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: openssl
-  binnames:
-    - openssl
-    - openssl-libs
-    - openssl-devel
-    - openssl-perl
-    - openssl-debuginfo
-    - openssl-debugsource
-  visiblename: openssl
-  version: 3.0.7
-  origversion: 1:3.0.7-6.el9_2
-  status: outdated
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: exherbo
   subrepo: arbor
   srcname: dev-libs/openssl
@@ -8269,6 +8398,15 @@
     - OpenSSL
   categories:
     - Unspecified
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 1.0.2u
+  origversion: null
+  status: outdated
   vulnerable: true
 - repo: fedora_40
   subrepo: updates
@@ -8330,6 +8468,25 @@
   vulnerable: true
 - repo: fedora_41
   subrepo: release
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-libs
+    - openssl-devel
+    - openssl-devel-engine
+    - openssl-perl
+  visiblename: openssl
+  version: 3.2.2
+  origversion: 1:3.2.2-9.fc41
+  status: legacy
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
+  subrepo: release
   srcname: mingw-openssl
   binnames:
     - mingw32-openssl
@@ -8345,25 +8502,6 @@
   summary: MinGW port of the OpenSSL toolkit
   licenses:
     - OpenSSL
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_41
-  subrepo: release
-  srcname: openssl
-  binnames:
-    - openssl
-    - openssl-libs
-    - openssl-devel
-    - openssl-devel-engine
-    - openssl-perl
-  visiblename: openssl
-  version: 3.2.2
-  origversion: 1:3.2.2-9.fc41
-  status: legacy
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - Apache-2.0
   categories:
     - Unspecified
   vulnerable: true
@@ -8408,6 +8546,25 @@
   vulnerable: true
 - repo: fedora_42
   subrepo: release
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-libs
+    - openssl-devel
+    - openssl-devel-engine
+    - openssl-perl
+  visiblename: openssl
+  version: 3.2.4
+  origversion: 1:3.2.4-3.fc42
+  status: legacy
+  summary: Utilities from the general purpose cryptography library with TLS implementation
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_42
+  subrepo: release
   srcname: mingw-openssl
   binnames:
     - mingw32-openssl
@@ -8423,25 +8580,6 @@
   summary: MinGW port of the OpenSSL toolkit
   licenses:
     - OpenSSL
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_42
-  subrepo: release
-  srcname: openssl
-  binnames:
-    - openssl
-    - openssl-libs
-    - openssl-devel
-    - openssl-devel-engine
-    - openssl-perl
-  visiblename: openssl
-  version: 3.2.4
-  origversion: 1:3.2.4-3.fc42
-  status: legacy
-  summary: Utilities from the general purpose cryptography library with TLS implementation
-  licenses:
-    - Apache-2.0
   categories:
     - Unspecified
   vulnerable: true
@@ -8542,6 +8680,15 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 3.0.21
+  origversion: null
+  status: legacy
+  vulnerable: true
 - repo: fedora_45
   subrepo: release
   srcname: mingw-openssl
@@ -8564,19 +8711,6 @@
     - OpenSSL
   categories:
     - Unspecified
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: openssl_oqs
-  visiblename: openssl
-  version: 3.6.2
-  origversion: null
-  status: outdated
-  summary: Cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-    - ulrik.strid@outlook.com
-  licenses:
-    - Apache-2.0
   vulnerable: true
 - repo: fedora_45
   subrepo: release
@@ -8673,31 +8807,13 @@
     - dev-libs
   vulnerable: true
 - repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 1.0.2u
-  origversion: null
-  status: outdated
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
+  subrepo: ia64_64
   srcname: openssl
   binname: openssl
   visiblename: openssl
   version: 1.0.2l
   origversion: null
   status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 1.0.2u
-  origversion: null
-  status: outdated
   vulnerable: true
 - repo: gentoo
   srcname: dev-libs/openssl-compat
@@ -8741,55 +8857,6 @@
   categories:
     - dev-libs
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: openssl-3
-  visiblename: openssl-3
-  version: 3.0.8
-  origversion: 3.0.8-150500.5.3.1
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 3.0.21
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 1.0.2l
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: gnuguix
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 1.1.1w
-  origversion: null
-  status: outdated
-  summary: SSL/TLS implementation
-  vulnerable: true
-- repo: gnuguix
-  srcname: openssl
-  binname: openssl
-  visiblename: openssl
-  version: 3.0.19
-  origversion: null
-  status: legacy
-  summary: SSL/TLS implementation
-  vulnerable: true
 - repo: gobolinux
   srcname: OpenSSL
   visiblename: OpenSSL
@@ -8817,36 +8884,48 @@
   status: legacy
   summary: Cryptography and SSL/TLS Toolkit
   vulnerable: true
-- repo: ibmi
+- repo: hpux_11_31
+  subrepo: hppa_32
   srcname: openssl
+  binname: openssl
   visiblename: openssl
-  version: 1.0.2t
-  origversion: 1.0.2t-1
-  status: outdated
-  summary: Open Source SSL/TLS toolkit
-  licenses:
-    - OpenSSL
-  categories:
-    - Unspecified
+  version: 1.0.2l
+  origversion: null
+  status: legacy
   vulnerable: true
-- repo: ibmi
+- repo: hpux_11_31
+  subrepo: hppa_32
   srcname: openssl
+  binname: openssl
   visiblename: openssl
-  version: 1.1.1w
-  origversion: 1.1.1w-1
+  version: 1.0.2p
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 1.0.2u
+  origversion: null
   status: outdated
-  summary: Open Source SSL/TLS toolkit
-  licenses:
-    - OpenSSL
-  categories:
-    - Unspecified
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: openssl
+  binname: openssl
+  visiblename: openssl
+  version: 1.0.2l
+  origversion: null
+  status: legacy
   vulnerable: true
 - repo: ibmi
   srcname: openssl
   binnames:
-    - openssl-devel
-    - libopenssl3
     - openssl
+    - libopenssl3
+    - openssl-devel
   visiblename: openssl
   version: 3.0.21
   origversion: 3.0.21-1
@@ -8856,33 +8935,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-  vulnerable: true
-- repo: kaos
-  subrepo: core
-  srcname: openssl1.1
-  binname: openssl1.1
-  visiblename: openssl1.1
-  version: 1.1.1w
-  origversion: 1.1.1w-3
-  status: outdated
-  summary: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security, legacy 1.1 version
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - custom:BSD
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: openssl_1_1
-  visiblename: openssl
-  version: 1.1.1w
-  origversion: null
-  status: outdated
-  summary: Cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-    - ulrik.strid@outlook.com
-  licenses:
-    - OpenSSL
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-libs/openssl-compat
@@ -8897,18 +8949,6 @@
     - openssl
   categories:
     - dev-libs
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: openssl_legacy
-  visiblename: openssl
-  version: 3.0.14
-  origversion: null
-  status: legacy
-  summary: A cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-  licenses:
-    - Apache-2.0
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-libs/openssl-compat
@@ -9140,19 +9180,6 @@
   categories:
     - devel
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: openssl-1_1
-  visiblename: openssl-1_1
-  version: 1.1.1l
-  origversion: 1.1.1l-150500.17.22.1
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - OpenSSL
-  categories:
-    - Productivity/Networking/Security
-  vulnerable: true
 - repo: macports
   srcname: devel/openssl11
   binname: openssl11
@@ -9265,6 +9292,19 @@
   categories:
     - Development/Other
   vulnerable: true
+- repo: nix_stable_25_05
+  srcname: openssl_3
+  visiblename: openssl
+  version: 3.0.18
+  origversion: null
+  status: legacy
+  summary: Cryptographic library that implements the SSL and TLS protocols
+  maintainers:
+    - theil.markus@gmail.com
+    - ulrik.strid@outlook.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: mx_21
   subrepo: ahs
   srcname: openssl
@@ -9287,6 +9327,18 @@
   vulnerable: true
 - repo: nix_stable_24_05
   srcname: openssl
+  visiblename: openssl
+  version: 3.0.14
+  origversion: null
+  status: legacy
+  summary: A cryptographic library that implements the SSL and TLS protocols
+  maintainers:
+    - theil.markus@gmail.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: openssl_legacy
   visiblename: openssl
   version: 3.0.14
   origversion: null
@@ -9372,6 +9424,16 @@
   licenses:
     - OpenSSL
   vulnerable: true
+- repo: scoop
+  subrepo: versions
+  binname: openssl1-light
+  visiblename: openssl1-light
+  version: 1.1.1w
+  origversion: null
+  status: outdated
+  licenses:
+    - OpenSSL|SSLeay
+  vulnerable: true
 - repo: nix_stable_24_11
   srcname: openssl_3
   visiblename: openssl
@@ -9424,19 +9486,6 @@
   licenses:
     - OpenSSL
   vulnerable: true
-- repo: nix_stable_25_05
-  srcname: openssl_3
-  visiblename: openssl
-  version: 3.0.18
-  origversion: null
-  status: legacy
-  summary: Cryptographic library that implements the SSL and TLS protocols
-  maintainers:
-    - theil.markus@gmail.com
-    - ulrik.strid@outlook.com
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: nix_stable_25_11
   srcname: openssl
   visiblename: openssl
@@ -9450,15 +9499,44 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: xrepo
-  srcname: openssl
+- repo: nix_stable_25_11
+  srcname: openssl_legacy
   visiblename: openssl
-  version: 1.1.1-w
+  version: 3.6.2
   origversion: null
   status: outdated
-  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+  summary: Cryptographic library that implements the SSL and TLS protocols
+  maintainers:
+    - theil.markus@gmail.com
+    - ulrik.strid@outlook.com
   licenses:
     - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: openssl_oqs
+  visiblename: openssl
+  version: 3.6.2
+  origversion: null
+  status: outdated
+  summary: Cryptographic library that implements the SSL and TLS protocols
+  maintainers:
+    - theil.markus@gmail.com
+    - ulrik.strid@outlook.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: openssl_1_1
+  visiblename: openssl
+  version: 1.1.1w
+  origversion: null
+  status: outdated
+  summary: Cryptographic library that implements the SSL and TLS protocols
+  maintainers:
+    - theil.markus@gmail.com
+    - ulrik.strid@outlook.com
+  licenses:
+    - OpenSSL
   vulnerable: true
 - repo: nix_stable_25_11
   srcname: openssl_3
@@ -9516,11 +9594,51 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: openeuler_20_03_lts_sp4
+- repo: openeuler_22_03_lts_sp3
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-libs
+    - openssl-perl
+    - openssl-devel
+    - openssl-help
+    - openssl-debuginfo
+    - openssl-debugsource
+  visiblename: openssl
+  version: 1.1.1wa
+  origversion: 1:1.1.1wa-2.oe2203sp3
+  status: outdated
+  summary: Cryptography and SSL/TLS Toolkit
+  licenses:
+    - OpenSSL and SSLeay
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: pclinuxos
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.0k
+  origversion: 1.1.0k-3pclos2019
+  status: legacy
+  summary: Secure Sockets Layer communications libs & utils
+  categories:
+    - System/Libraries
+  vulnerable: true
+- repo: pclinuxos
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.1w
+  origversion: 1.1.1w-1pclos2023
+  status: outdated
+  summary: Secure Sockets Layer communications libs & utils
+  categories:
+    - System/Libraries
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp3
   srcname: openssl
   visiblename: openssl
   version: 1.1.1f
-  origversion: 1:1.1.1f-31.oe2003sp4
+  origversion: 1:1.1.1f-13.oe1
   status: outdated
   summary: Cryptography and SSL/TLS Toolkit
   licenses:
@@ -9528,24 +9646,11 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: openssl-1_1
-  visiblename: openssl-1_1
-  version: 1.1.1l
-  origversion: 1.1.1l-150500.15.4
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - OpenSSL
-  categories:
-    - Productivity/Networking/Security
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp3
+- repo: openeuler_20_03_lts_sp4
   srcname: openssl
   visiblename: openssl
   version: 1.1.1f
-  origversion: 1:1.1.1f-13.oe1
+  origversion: 1:1.1.1f-31.oe2003sp4
   status: outdated
   summary: Cryptography and SSL/TLS Toolkit
   licenses:
@@ -9572,25 +9677,15 @@
   categories:
     - Development/Libraries
   vulnerable: true
-- repo: openeuler_22_03_lts_sp3
-  srcname: openssl
-  binnames:
-    - openssl
-    - openssl-libs
-    - openssl-perl
-    - openssl-devel
-    - openssl-help
-    - openssl-debuginfo
-    - openssl-debugsource
-  visiblename: openssl
-  version: 1.1.1wa
-  origversion: 1:1.1.1wa-2.oe2203sp3
+- repo: pclinuxos
+  srcname: openssl0.9.8
+  visiblename: openssl0.9.8
+  version: 0.9.8r
+  origversion: 0.9.8r-1pclos2020
   status: outdated
-  summary: Cryptography and SSL/TLS Toolkit
-  licenses:
-    - OpenSSL and SSLeay
+  summary: Secure Sockets Layer communications libs & utils
   categories:
-    - Unspecified
+    - System/Libraries
   vulnerable: true
 - repo: openeuler_22_03_lts_sp4
   srcname: openssl
@@ -9628,6 +9723,19 @@
     - OpenSSL and SSLeay
   categories:
     - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: openssl-1_0_0
+  visiblename: openssl-1_0_0
+  version: 1.0.2p
+  origversion: 1.0.2p-150000.3.79.1
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - OpenSSL
+  categories:
+    - Productivity/Networking/Security
   vulnerable: true
 - repo: openeuler_24_03_lts
   srcname: openssl
@@ -9739,19 +9847,6 @@
     - OpenSSL and SSLeay
   categories:
     - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: openssl-1_0_0
-  visiblename: openssl-1_0_0
-  version: 1.0.2p
-  origversion: 1.0.2p-150000.3.73.1
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - OpenSSL
-  categories:
-    - Productivity/Networking/Security
   vulnerable: true
 - repo: openeuler_25_03
   srcname: openssl
@@ -9941,6 +10036,19 @@
   categories:
     - utils
   vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: openssl-1_0_0
+  visiblename: openssl-1_0_0
+  version: 1.0.2p
+  origversion: 1.0.2p-150000.3.82.1
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - OpenSSL
+  categories:
+    - Productivity/Networking/Security
+  vulnerable: true
 - repo: openkylin_2_0
   subrepo: nile/main
   srcname: openssl1
@@ -9959,6 +10067,16 @@
     - sebastian@breakpoint.cc
   categories:
     - utils
+  vulnerable: true
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: openssl
+  visiblename: openssl
+  version: 1.1.1m
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
   vulnerable: true
 - repo: openkylin_2_0
   subrepo: nile-proposed/main
@@ -10023,19 +10141,6 @@
   categories:
     - utils
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: openssl-3
-  visiblename: openssl-3
-  version: 3.0.8
-  origversion: 3.0.8-150500.3.1
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: openssl1
@@ -10054,19 +10159,6 @@
     - sebastian@breakpoint.cc
   categories:
     - utils
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: openssl-1_1
-  visiblename: openssl-1_1
-  version: 1.1.1l
-  origversion: 1.1.1l-150500.17.25.1
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - OpenSSL
-  categories:
-    - Productivity/Networking/Security
   vulnerable: true
 - repo: openkylin_3_0
   subrepo: huanghe-proposed/main
@@ -10256,11 +10348,11 @@
     - Productivity/Networking/Security
   vulnerable: true
 - repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: openssl-1_0_0
-  visiblename: openssl-1_0_0
-  version: 1.0.2p
-  origversion: 1.0.2p-150000.3.76.1
+  subrepo: main/oss
+  srcname: openssl-1_1
+  visiblename: openssl-1_1
+  version: 1.1.1l
+  origversion: 1.1.1l-150500.15.4
   status: outdated
   summary: Secure Sockets and Transport Layer Security
   licenses:
@@ -10269,11 +10361,11 @@
     - Productivity/Networking/Security
   vulnerable: true
 - repo: opensuse_leap_15_5
-  subrepo: updates/sle
+  subrepo: main/oss
   srcname: openssl-1_0_0
   visiblename: openssl-1_0_0
   version: 1.0.2p
-  origversion: 1.0.2p-150000.3.79.1
+  origversion: 1.0.2p-150000.3.73.1
   status: outdated
   summary: Secure Sockets and Transport Layer Security
   licenses:
@@ -10282,17 +10374,27 @@
     - Productivity/Networking/Security
   vulnerable: true
 - repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: openssl-1_0_0
-  visiblename: openssl-1_0_0
-  version: 1.0.2p
-  origversion: 1.0.2p-150000.3.82.1
+  subrepo: main/oss
+  srcname: openssl-3
+  visiblename: openssl-3
+  version: 3.0.8
+  origversion: 3.0.8-150500.3.1
   status: outdated
   summary: Secure Sockets and Transport Layer Security
   licenses:
-    - OpenSSL
+    - Apache-2.0
   categories:
-    - Productivity/Networking/Security
+    - Unspecified
+  vulnerable: true
+- repo: scoop
+  subrepo: versions
+  binname: openssl1
+  visiblename: openssl1
+  version: 1.1.1w
+  origversion: null
+  status: outdated
+  licenses:
+    - OpenSSL|SSLeay
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
@@ -10378,6 +10480,32 @@
   visiblename: openssl-1_1
   version: 1.1.1l
   origversion: 1.1.1l-150500.17.19.1
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - OpenSSL
+  categories:
+    - Productivity/Networking/Security
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: openssl-1_1
+  visiblename: openssl-1_1
+  version: 1.1.1l
+  origversion: 1.1.1l-150500.17.22.1
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - OpenSSL
+  categories:
+    - Productivity/Networking/Security
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: openssl-1_1
+  visiblename: openssl-1_1
+  version: 1.1.1l
+  origversion: 1.1.1l-150500.17.25.1
   status: outdated
   summary: Secure Sockets and Transport Layer Security
   licenses:
@@ -10528,15 +10656,18 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: openssl
-  visiblename: openssl
-  version: 1.1.1zh
-  origversion: null
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: openssl-3
+  visiblename: openssl-3
+  version: 3.0.8
+  origversion: 3.0.8-150500.5.3.1
   status: outdated
-  maintainers:
-    - volkerdi@slackware.com
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
@@ -10570,6 +10701,19 @@
   visiblename: openssl-3
   version: 3.0.8
   origversion: 3.0.8-150500.5.36.1
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: openssl-3
+  visiblename: openssl-3
+  version: 3.0.8
+  origversion: 3.0.8-150500.5.39.1
   status: outdated
   summary: Secure Sockets and Transport Layer Security
   licenses:
@@ -10630,58 +10774,6 @@
     - Unspecified
   vulnerable: true
 - repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: openssl-1_0_0
-  visiblename: openssl-1_0_0
-  version: 1.0.2p
-  origversion: 1.0.2p-150000.3.91.1
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - OpenSSL
-  categories:
-    - Productivity/Networking/Security
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: openssl-1_1
-  visiblename: openssl-1_1
-  version: 1.1.1w
-  origversion: 1.1.1w-150600.3.10
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - OpenSSL
-  categories:
-    - Productivity/Networking/Security
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: openssl-3
-  visiblename: openssl-3
-  version: 3.1.4
-  origversion: 3.1.4-150600.3.6
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: openssl
-  visiblename: openssl
-  version: 3.1.4
-  origversion: 3.1.4-150600.2.1
-  status: outdated
-  summary: Secure Sockets and Transport Layer Security
-  licenses:
-    - Apache-2.0
-  categories:
-    - Productivity/Networking/Security
-  vulnerable: true
-- repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: openssl-1_0_0
   visiblename: openssl-1_0_0
@@ -10693,6 +10785,19 @@
     - OpenSSL
   categories:
     - Productivity/Networking/Security
+  vulnerable: true
+- repo: ubi_8
+  subrepo: appstream
+  srcname: compat-openssl10
+  visiblename: compat-openssl10
+  version: 1.0.2o
+  origversion: 1:1.0.2o-4.el8_10.4
+  status: outdated
+  summary: Compatibility version of the OpenSSL library
+  licenses:
+    - OpenSSL
+  categories:
+    - System Environment/Libraries
   vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: updates/sle
@@ -10745,26 +10850,6 @@
     - OpenSSL
   categories:
     - Productivity/Networking/Security
-  vulnerable: true
-- repo: pclinuxos
-  srcname: openssl
-  visiblename: openssl
-  version: 1.1.0k
-  origversion: 1.1.0k-3pclos2019
-  status: legacy
-  summary: Secure Sockets Layer communications libs & utils
-  categories:
-    - System/Libraries
-  vulnerable: true
-- repo: pclinuxos
-  srcname: openssl
-  visiblename: openssl
-  version: 1.1.1w
-  origversion: 1.1.1w-1pclos2023
-  status: outdated
-  summary: Secure Sockets Layer communications libs & utils
-  categories:
-    - System/Libraries
   vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: updates/sle
@@ -10831,6 +10916,16 @@
   categories:
     - Productivity/Networking/Security
   vulnerable: true
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: openssl-solibs
+  visiblename: openssl-solibs
+  version: 1.1.1m
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: openssl-1_1
@@ -10843,16 +10938,6 @@
     - OpenSSL
   categories:
     - Productivity/Networking/Security
-  vulnerable: true
-- repo: slackware_15_0
-  subrepo: slackware
-  binname: openssl-solibs
-  visiblename: openssl-solibs
-  version: 1.1.1m
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
   vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: updates/sle
@@ -11010,6 +11095,58 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: openssl-1_0_0
+  visiblename: openssl-1_0_0
+  version: 1.0.2p
+  origversion: 1.0.2p-150000.3.91.1
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - OpenSSL
+  categories:
+    - Productivity/Networking/Security
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: openssl-1_1
+  visiblename: openssl-1_1
+  version: 1.1.1w
+  origversion: 1.1.1w-150600.3.10
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - OpenSSL
+  categories:
+    - Productivity/Networking/Security
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: openssl-3
+  visiblename: openssl-3
+  version: 3.1.4
+  origversion: 3.1.4-150600.3.6
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: openssl
+  visiblename: openssl
+  version: 3.1.4
+  origversion: 3.1.4-150600.2.1
+  status: outdated
+  summary: Secure Sockets and Transport Layer Security
+  licenses:
+    - Apache-2.0
+  categories:
+    - Productivity/Networking/Security
+  vulnerable: true
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: openssl-3
@@ -11023,7 +11160,7 @@
     - openssl-3-doc
   visiblename: openssl-3
   version: 3.5.3
-  origversion: 3.5.3-11.1
+  origversion: 3.5.3-11.2
   status: outdated
   summary: Secure Sockets and Transport Layer Security
   licenses:
@@ -11040,7 +11177,7 @@
     - libopenssl-fips-provider
   visiblename: openssl
   version: 3.5.3
-  origversion: 3.5.3-1.3
+  origversion: 3.5.3-1.4
   status: outdated
   summary: Secure Sockets and Transport Layer Security
   licenses:
@@ -11139,6 +11276,26 @@
   categories:
     - utils
   vulnerable: true
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: openssl
+  visiblename: openssl
+  version: 1.1.1zh
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: openssl-solibs
+  visiblename: openssl-solibs
+  version: 1.1.1zh
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
 - repo: openwrt_24_10_x86_64
   subrepo: base
   srcname: feeds/base/package/libs/openssl
@@ -11164,6 +11321,16 @@
     - cotequeiroz@gmail.com
   categories:
     - libs
+  vulnerable: true
+- repo: slackware_15_0
+  subrepo: slackware
+  binname: openssl
+  visiblename: openssl
+  version: 1.1.1m
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
   vulnerable: true
 - repo: openwrt_24_10_x86_64
   subrepo: base
@@ -11364,16 +11531,6 @@
     - sebastian@breakpoint.cc
   categories:
     - debian-installer
-  vulnerable: true
-- repo: slackware_15_0
-  subrepo: patches
-  binname: openssl
-  visiblename: openssl
-  version: 1.1.1zh
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
   vulnerable: true
 - repo: raspbian_oldstable
   subrepo: main
@@ -11622,26 +11779,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: slackware_15_0
-  subrepo: patches
-  binname: openssl-solibs
-  visiblename: openssl-solibs
-  version: 1.1.1zh
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: xrepo
-  srcname: openssl
-  visiblename: openssl
-  version: 1.1.1-s
-  origversion: null
-  status: legacy
-  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: rocky_8
   subrepo: BaseOS
   srcname: openssl
@@ -11766,6 +11903,26 @@
     - System/Libraries
   vulnerable: true
 - repo: rosa_13
+  subrepo: contrib/release
+  srcname: openssl1.0
+  binnames:
+    - lib64crypto1.0.0
+    - lib64ssl1.0.0
+    - lib64crypto10
+    - lib64ssl10
+  visiblename: openssl1.0
+  version: 1.0.2u
+  origversion: 1.0.2u-6
+  status: outdated
+  summary: Compat libraries of OpenSSL 1.0
+  maintainers:
+    - alexander@mezon.ru
+  licenses:
+    - BSD-like
+  categories:
+    - System/Libraries
+  vulnerable: true
+- repo: rosa_13
   subrepo: main/release
   srcname: openssl1.1
   binnames:
@@ -11784,26 +11941,6 @@
     - i.gaptrakhmanov@rosa.ru
   licenses:
     - OpenSSL
-  categories:
-    - System/Libraries
-  vulnerable: true
-- repo: rosa_13
-  subrepo: contrib/release
-  srcname: openssl1.0
-  binnames:
-    - lib64crypto1.0.0
-    - lib64ssl1.0.0
-    - lib64crypto10
-    - lib64ssl10
-  visiblename: openssl1.0
-  version: 1.0.2u
-  origversion: 1.0.2u-6
-  status: outdated
-  summary: Compat libraries of OpenSSL 1.0
-  maintainers:
-    - alexander@mezon.ru
-  licenses:
-    - BSD-like
   categories:
     - System/Libraries
   vulnerable: true
@@ -11833,43 +11970,13 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: scoop
-  subrepo: main
-  binname: openssl-lts-light
-  visiblename: openssl-lts-light
-  version: 3.0.22
-  origversion: null
-  status: outdated
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: scoop
-  subrepo: versions
-  binname: openssl1-light
-  visiblename: openssl1-light
-  version: 1.1.1w
-  origversion: null
-  status: outdated
-  licenses:
-    - OpenSSL|SSLeay
-  vulnerable: true
-- repo: scoop
-  subrepo: versions
-  binname: openssl1
-  visiblename: openssl1
-  version: 1.1.1w
-  origversion: null
-  status: outdated
-  licenses:
-    - OpenSSL|SSLeay
-  vulnerable: true
 - repo: slackware_15_0
-  subrepo: slackware
-  binname: openssl
-  visiblename: openssl
-  version: 1.1.1m
+  subrepo: patches
+  binname: openssl-solibs
+  visiblename: openssl-solibs
+  version: 1.1.1zh
   origversion: null
-  status: legacy
+  status: outdated
   maintainers:
     - volkerdi@slackware.com
   vulnerable: true
@@ -12098,6 +12205,16 @@
   categories:
     - development
   vulnerable: true
+- repo: xrepo
+  srcname: openssl3
+  visiblename: openssl3
+  version: 3.0.7
+  origversion: null
+  status: legacy
+  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: slitaz_x86_64
   srcname: openssl11
   binname: openssl11
@@ -12173,20 +12290,6 @@
   categories:
     - development
   vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: libssl1.1
-  binname: libcrypto1.1
-  visiblename: libcrypto1.1
-  version: 1.1.1w
-  origversion: 1.1.1w_1
-  status: outdated
-  summary: Toolkit for Secure Sockets Layer and Transport Layer Security (version 1.1) - crypto library
-  maintainers:
-    - void@placeviolette.net
-  licenses:
-    - OpenSSL
-  vulnerable: true
 - repo: tur
   srcname: openssl-1.1
   binname: openssl-1.1
@@ -12221,36 +12324,27 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: ubi_8
-  subrepo: appstream
-  srcname: compat-openssl10
-  visiblename: compat-openssl10
-  version: 1.0.2o
-  origversion: 1:1.0.2o-4.el8_10.4
-  status: outdated
-  summary: Compatibility version of the OpenSSL library
-  licenses:
-    - OpenSSL
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
 - repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: openssl098
+  subrepo: trusty/main
+  srcname: openssl
   binnames:
-    - libssl0.9.8
-    - libssl0.9.8-dbg
-    - libcrypto0.9.8-udeb
-  visiblename: openssl098
-  version: 0.9.8o
-  origversion: 0.9.8o-7ubuntu3.1
+    - openssl
+    - libssl1.0.0
+    - libcrypto1.0.0-udeb
+    - libssl1.0.0-udeb
+    - libssl-dev
+    - libssl-doc
+    - libssl1.0.0-dbg
+  visiblename: openssl
+  version: 1.0.1f
+  origversion: 1.0.1f-1ubuntu2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - christoph.martin@uni-mainz.de
     - kurt@roeckx.be
   categories:
-    - universe/utils
+    - utils
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty-updates/main
@@ -12293,26 +12387,22 @@
     - universe/utils
   vulnerable: true
 - repo: ubuntu_14_04
-  subrepo: trusty/main
-  srcname: openssl
+  subrepo: trusty/universe
+  srcname: openssl098
   binnames:
-    - openssl
-    - libssl1.0.0
-    - libcrypto1.0.0-udeb
-    - libssl1.0.0-udeb
-    - libssl-dev
-    - libssl-doc
-    - libssl1.0.0-dbg
-  visiblename: openssl
-  version: 1.0.1f
-  origversion: 1.0.1f-1ubuntu2
+    - libssl0.9.8
+    - libssl0.9.8-dbg
+    - libcrypto0.9.8-udeb
+  visiblename: openssl098
+  version: 0.9.8o
+  origversion: 0.9.8o-7ubuntu3.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - christoph.martin@uni-mainz.de
     - kurt@roeckx.be
   categories:
-    - utils
+    - universe/utils
   vulnerable: true
 - repo: ubuntu_16_04
   subrepo: xenial-updates/main
@@ -12445,6 +12535,28 @@
     - utils
   vulnerable: true
 - repo: ubuntu_20_04
+  subrepo: focal/main
+  srcname: openssl
+  binnames:
+    - openssl
+    - libssl1.1
+    - libcrypto1.1-udeb
+    - libssl1.1-udeb
+    - libssl-dev
+    - libssl-doc
+  visiblename: openssl
+  version: 1.1.1f
+  origversion: 1.1.1f-1ubuntu2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - christoph.martin@uni-mainz.de
+    - kurt@roeckx.be
+    - sebastian@breakpoint.cc
+  categories:
+    - utils
+  vulnerable: true
+- repo: ubuntu_20_04
   subrepo: focal-updates/main
   srcname: openssl
   binnames:
@@ -12466,19 +12578,19 @@
   categories:
     - utils
   vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/main
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/main
   srcname: openssl
   binnames:
     - openssl
-    - libssl1.1
-    - libcrypto1.1-udeb
-    - libssl1.1-udeb
+    - libssl3
+    - libcrypto3-udeb
+    - libssl3-udeb
     - libssl-dev
     - libssl-doc
   visiblename: openssl
-  version: 1.1.1f
-  origversion: 1.1.1f-1ubuntu2
+  version: 3.0.2
+  origversion: 3.0.2-0ubuntu1.31
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -12511,58 +12623,14 @@
     - utils
   vulnerable: true
 - repo: xrepo
-  srcname: openssl3
-  visiblename: openssl3
-  version: 3.0.2
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.1-p
   origversion: null
   status: legacy
   summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
   licenses:
     - Apache-2.0
-  vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy-updates/main
-  srcname: openssl
-  binnames:
-    - openssl
-    - libssl3
-    - libcrypto3-udeb
-    - libssl3-udeb
-    - libssl-dev
-    - libssl-doc
-  visiblename: openssl
-  version: 3.0.2
-  origversion: 3.0.2-0ubuntu1.31
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - christoph.martin@uni-mainz.de
-    - kurt@roeckx.be
-    - sebastian@breakpoint.cc
-  categories:
-    - utils
-  vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble-updates/main
-  srcname: openssl
-  binnames:
-    - openssl
-    - libssl3t64
-    - libcrypto3-udeb
-    - libssl3-udeb
-    - libssl-dev
-    - libssl-doc
-  visiblename: openssl
-  version: 3.0.13
-  origversion: 3.0.13-0ubuntu3.18
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - christoph.martin@uni-mainz.de
-    - kurt@roeckx.be
-    - sebastian@breakpoint.cc
-  categories:
-    - utils
   vulnerable: true
 - repo: ubuntu_24_04
   subrepo: noble/main
@@ -12586,40 +12654,19 @@
   categories:
     - utils
   vulnerable: true
-- repo: xrepo
-  srcname: openssl
-  visiblename: openssl
-  version: 1.0.2-u
-  origversion: null
-  status: outdated
-  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: xrepo
-  srcname: openssl
-  visiblename: openssl
-  version: 1.1.1-t
-  origversion: null
-  status: legacy
-  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: ubuntu_25_04
-  subrepo: plucky/main
+- repo: ubuntu_24_04
+  subrepo: noble-updates/main
   srcname: openssl
   binnames:
     - openssl
-    - openssl-provider-legacy
     - libssl3t64
     - libcrypto3-udeb
     - libssl3-udeb
     - libssl-dev
     - libssl-doc
   visiblename: openssl
-  version: 3.4.1
-  origversion: 3.4.1-1ubuntu3
+  version: 3.0.13
+  origversion: 3.0.13-0ubuntu3.18
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -12652,8 +12699,8 @@
   categories:
     - utils
   vulnerable: true
-- repo: ubuntu_25_10
-  subrepo: questing-updates/main
+- repo: ubuntu_25_04
+  subrepo: plucky/main
   srcname: openssl
   binnames:
     - openssl
@@ -12664,8 +12711,8 @@
     - libssl-dev
     - libssl-doc
   visiblename: openssl
-  version: 3.5.3
-  origversion: 3.5.3-1ubuntu3.4
+  version: 3.4.1
+  origversion: 3.4.1-1ubuntu3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -12698,8 +12745,8 @@
   categories:
     - utils
   vulnerable: true
-- repo: ubuntu_26_04
-  subrepo: resolute-updates/main
+- repo: ubuntu_25_10
+  subrepo: questing-updates/main
   srcname: openssl
   binnames:
     - openssl
@@ -12710,8 +12757,8 @@
     - libssl-dev
     - libssl-doc
   visiblename: openssl
-  version: 3.5.5
-  origversion: 3.5.5-1ubuntu3.8
+  version: 3.5.3
+  origversion: 3.5.3-1ubuntu3.4
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -12735,6 +12782,29 @@
   visiblename: openssl
   version: 3.5.5
   origversion: 3.5.5-1ubuntu3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - christoph.martin@uni-mainz.de
+    - kurt@roeckx.be
+    - sebastian@breakpoint.cc
+  categories:
+    - utils
+  vulnerable: true
+- repo: ubuntu_26_04
+  subrepo: resolute-updates/main
+  srcname: openssl
+  binnames:
+    - openssl
+    - openssl-provider-legacy
+    - libssl3t64
+    - libcrypto3-udeb
+    - libssl3-udeb
+    - libssl-dev
+    - libssl-doc
+  visiblename: openssl
+  version: 3.5.5
+  origversion: 3.5.5-1ubuntu3.8
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -12774,15 +12844,19 @@
   categories:
     - utils
   vulnerable: true
-- repo: xrepo
-  srcname: openssl3
-  visiblename: openssl3
-  version: 3.0.3
-  origversion: null
-  status: legacy
-  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: libssl1.1
+  binname: libcrypto1.1
+  visiblename: libcrypto1.1
+  version: 1.1.1w
+  origversion: 1.1.1w_1
+  status: outdated
+  summary: Toolkit for Secure Sockets Layer and Transport Layer Security (version 1.1) - crypto library
+  maintainers:
+    - void@placeviolette.net
   licenses:
-    - Apache-2.0
+    - OpenSSL
   vulnerable: true
 - repo: void_x86_64
   subrepo: x86_64
@@ -12804,6 +12878,16 @@
   version: 1.0.0
   origversion: null
   status: legacy
+  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: xrepo
+  srcname: openssl
+  visiblename: openssl
+  version: 1.0.2-u
+  origversion: null
+  status: outdated
   summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
   licenses:
     - Apache-2.0
@@ -12871,16 +12955,6 @@
 - repo: xrepo
   srcname: openssl
   visiblename: openssl
-  version: 1.1.1-p
-  origversion: null
-  status: legacy
-  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: xrepo
-  srcname: openssl
-  visiblename: openssl
   version: 1.1.1-q
   origversion: null
   status: legacy
@@ -12899,6 +12973,36 @@
     - Apache-2.0
   vulnerable: true
 - repo: xrepo
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.1-s
+  origversion: null
+  status: legacy
+  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: xrepo
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.1-t
+  origversion: null
+  status: legacy
+  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: xrepo
+  srcname: openssl
+  visiblename: openssl
+  version: 1.1.1-w
+  origversion: null
+  status: outdated
+  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: xrepo
   srcname: openssl3
   visiblename: openssl3
   version: 3.0.0
@@ -12912,6 +13016,26 @@
   srcname: openssl3
   visiblename: openssl3
   version: 3.0.1
+  origversion: null
+  status: legacy
+  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: xrepo
+  srcname: openssl3
+  visiblename: openssl3
+  version: 3.0.2
+  origversion: null
+  status: legacy
+  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: xrepo
+  srcname: openssl3
+  visiblename: openssl3
+  version: 3.0.3
   origversion: null
   status: legacy
   summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
@@ -12942,16 +13066,6 @@
   srcname: openssl3
   visiblename: openssl3
   version: 3.0.6
-  origversion: null
-  status: legacy
-  summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: xrepo
-  srcname: openssl3
-  visiblename: openssl3
-  version: 3.0.7
   origversion: null
   status: legacy
   summary: A robust, commercial-grade, and full-featured toolkit for TLS and SSL.
