@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,746 · **Forks**: 11,741 · **Open issues**: 12,113 · **Contributors**: 1,300
+- **Stars**: 31,751 · **Forks**: 11,744 · **Open issues**: 12,121 · **Contributors**: 1,300
 
 ## Totals (cumulative)
 
-- **Releases**: 326 · **Merged PRs**: 153 · **Open PRs**: 871 · **Closed issues**: 11199 · **Open issues**: 914 · **Commits**: 42046
+- **Releases**: 326 · **Merged PRs**: 153 · **Open PRs**: 878 · **Closed issues**: 11199 · **Open issues**: 922 · **Commits**: 42046
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 0 | 334 | 37 | 124 | 160 |
-| last60d | 2026-10-20 | 4 | 2 | 503 | 92 | 217 | 413 |
-| 90d | 2026-09-20 | 10 | 4 | 568 | 144 | 243 | 581 |
-| last180d | 2026-06-22 | 16 | 5 | 680 | 305 | 336 | 1448 |
-| 360d | 2025-12-24 | 34 | 8 | 793 | 663 | 462 | 2796 |
-| last720d | 2024-12-29 | 57 | 14 | 841 | 1361 | 601 | 5900 |
+| 30d | 2026-11-20 | 3 | 0 | 332 | 36 | 129 | 97 |
+| last60d | 2026-10-21 | 4 | 2 | 509 | 92 | 216 | 367 |
+| 90d | 2026-09-21 | 10 | 4 | 573 | 141 | 250 | 521 |
+| last180d | 2026-06-23 | 16 | 5 | 685 | 296 | 339 | 1356 |
+| 360d | 2025-12-25 | 34 | 8 | 800 | 661 | 470 | 2784 |
+| last720d | 2024-12-30 | 57 | 14 | 848 | 1358 | 609 | 5900 |
 
 ## Release assets
 
@@ -86,7 +86,7 @@ Reported by **987** distros on [repology.org](https://repology.org/project/opens
 | Ubuntu 26.04 LTS | `3.5.5` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `3.0.13` | ⚠️ outdated |
 | Arch | `4.1.1` | ✅ latest |
-| Homebrew | `3.6.5` | 🪦 legacy |
+| Homebrew | `3.5.10` | 🪦 legacy |
 | Fedora rawhide | `4.0.4` | ⚠️ outdated |
 | Nix unstable | `3.5.9` | 🪦 legacy |
 | Void | `3.5.10` | ⚠️ outdated |
@@ -102,4 +102,4 @@ Install metadata for openssl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:30:12Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:20:54Z._
