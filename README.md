@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,751 · **Forks**: 11,744 · **Open issues**: 12,121 · **Contributors**: 1,300
+- **Stars**: 31,756 · **Forks**: 11,746 · **Open issues**: 12,127 · **Contributors**: 1,300
 
 ## Totals (cumulative)
 
-- **Releases**: 326 · **Merged PRs**: 153 · **Open PRs**: 878 · **Closed issues**: 11199 · **Open issues**: 922 · **Commits**: 42046
+- **Releases**: 326 · **Merged PRs**: 153 · **Open PRs**: 886 · **Closed issues**: 11200 · **Open issues**: 927 · **Commits**: 42046
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 0 | 332 | 36 | 129 | 97 |
-| last60d | 2026-10-21 | 4 | 2 | 509 | 92 | 216 | 367 |
-| 90d | 2026-09-21 | 10 | 4 | 573 | 141 | 250 | 521 |
-| last180d | 2026-06-23 | 16 | 5 | 685 | 296 | 339 | 1356 |
-| 360d | 2025-12-25 | 34 | 8 | 800 | 661 | 470 | 2784 |
-| last720d | 2024-12-30 | 57 | 14 | 848 | 1358 | 609 | 5900 |
+| 30d | 2026-11-21 | 3 | 0 | 334 | 37 | 134 | 97 |
+| last60d | 2026-10-22 | 4 | 2 | 509 | 90 | 215 | 367 |
+| 90d | 2026-09-22 | 10 | 4 | 574 | 142 | 254 | 521 |
+| last180d | 2026-06-24 | 16 | 5 | 693 | 295 | 342 | 1356 |
+| 360d | 2025-12-26 | 34 | 8 | 808 | 662 | 475 | 2784 |
+| last720d | 2024-12-31 | 57 | 14 | 856 | 1359 | 614 | 5898 |
 
 ## Release assets
 
@@ -74,25 +74,6 @@ Lowest-scoring checks:
 | [openssl-4.1.1.tar.gz.sha1](https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.sha1) | 63 B | `other` |
 | [openssl-4.1.1.tar.gz.sha256](https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz.sha256) | 87 B | `other` |
 
-## Distribution status
-
-Reported by **987** distros on [repology.org](https://repology.org/project/openssl). **60** are ✅ on the latest upstream release, **602** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.9` | 🪦 legacy |
-| Debian 14 | `3.5.9` | 🪦 legacy |
-| Debian 13 | `3.5.9` | 🪦 legacy |
-| Ubuntu 26.04 LTS | `3.5.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.0.13` | ⚠️ outdated |
-| Arch | `4.1.1` | ✅ latest |
-| Homebrew | `3.5.10` | 🪦 legacy |
-| Fedora rawhide | `4.0.4` | ⚠️ outdated |
-| Nix unstable | `3.5.9` | 🪦 legacy |
-| Void | `3.5.10` | ⚠️ outdated |
-| Alpine edge | `3.5.10` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.5.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for openssl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `openssl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +83,4 @@ Install metadata for openssl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:20:54Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:01Z._
