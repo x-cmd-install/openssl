@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,779 · **Forks**: 11,761 · **Open issues**: 12,154 · **Contributors**: 1,304
+- **Stars**: 31,790 · **Forks**: 11,762 · **Open issues**: 12,160 · **Contributors**: 1,304
 
 ## Totals (cumulative)
 
-- **Releases**: 326 · **Merged PRs**: 153 · **Open PRs**: 895 · **Closed issues**: 11217 · **Open issues**: 937 · **Commits**: 42095
+- **Releases**: 326 · **Merged PRs**: 153 · **Open PRs**: 911 · **Closed issues**: 11217 · **Open issues**: 943 · **Commits**: 42095
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 0 | 340 | 39 | 140 | 127 |
-| last60d | 2026-10-25 | 3 | 1 | 508 | 94 | 228 | 402 |
-| 90d | 2026-09-25 | 9 | 3 | 585 | 138 | 268 | 558 |
-| last180d | 2026-06-27 | 16 | 5 | 701 | 303 | 358 | 1404 |
-| 360d | 2025-12-29 | 34 | 8 | 817 | 670 | 490 | 2832 |
-| last720d | 2025-01-03 | 57 | 14 | 865 | 1368 | 628 | 5941 |
+| 30d | 2026-11-25 | 3 | 0 | 342 | 38 | 145 | 127 |
+| last60d | 2026-10-26 | 3 | 1 | 523 | 94 | 229 | 402 |
+| 90d | 2026-09-26 | 9 | 3 | 599 | 137 | 274 | 558 |
+| last180d | 2026-06-28 | 16 | 5 | 717 | 300 | 364 | 1404 |
+| 360d | 2025-12-30 | 34 | 8 | 833 | 669 | 496 | 2832 |
+| last720d | 2025-01-04 | 57 | 14 | 881 | 1366 | 633 | 5939 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for openssl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:26:13Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:31:33Z._
